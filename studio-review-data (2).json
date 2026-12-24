@@ -1,0 +1,3708 @@
+{
+  "meta": {
+    "schemaVersion": "1.0.0",
+    "studioName": "প্রচার প্রচারণা রেকর্ডিং স্টুডিও",
+    "isDemoData": true,
+    "demoLabel": "নমুনা ডেটা (Demo / Sample Dataset)",
+    "disclaimer": "এই ফাইলের সকল ভিডিও কাউন্টার (Likes, Comments, Shares) এবং গ্রাহক রিভিউ শুধুমাত্র প্রদর্শনী ও ডেমো উদ্দেশ্যে তৈরি। এগুলো আসল অর্ডার বা বাস্তব গ্রাহক পরিসংখ্যান নয়।",
+    "totalVideos": 63,
+    "totalReviews": 112,
+    "uniqueCounterValuesCount": 189,
+    "counterRange": {
+      "min": 700,
+      "max": 2484,
+      "commentsRange": [
+        700,
+        944
+      ],
+      "sharesRange": [
+        950,
+        1241
+      ],
+      "likesRange": [
+        1291,
+        2484
+      ]
+    },
+    "generatedDate": "2026-12-24"
+  },
+  "videos": [
+    {
+      "id": "vid-demo-01",
+      "index": 1,
+      "title": "ভিডিও গান — উন্নয়নের অঙ্গীকার — নমুনা ক্লিপ #1",
+      "categoryId": "video_song",
+      "categoryLabel": "ভিডিও গান",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "src": "demos/video-song-1.mp4",
+      "thumbnail": "demos/thumb-video-song-1.jpg",
+      "durationSec": 60,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1432,
+        "comments": 840,
+        "shares": 1219,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-01-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-01-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-02",
+      "index": 2,
+      "title": "মোশন গ্রাফিক্স বিজ্ঞাপন — এলাকার স্বপ্নের গান — ডেমো #2",
+      "categoryId": "motion",
+      "categoryLabel": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "src": "demos/motion-1.mp4",
+      "thumbnail": "demos/thumb-motion-1.jpg",
+      "durationSec": 45,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1291,
+        "comments": 916,
+        "shares": 1230,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-02-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-02-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-03",
+      "index": 3,
+      "title": "ছবি দিয়ে বিজ্ঞাপন — জনতার কণ্ঠে প্রচারণা — রিল #3",
+      "categoryId": "photo_ad",
+      "categoryLabel": "ছবি দিয়ে বিজ্ঞাপন",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "src": "demos/photo-ad-1.mp4",
+      "thumbnail": "demos/thumb-photo-ad-1.jpg",
+      "durationSec": 35,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1795,
+        "comments": 907,
+        "shares": 1188,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-03-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-03-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-04",
+      "index": 4,
+      "title": "AI ভিডিও বিজ্ঞাপন — আধুনিক ডিজিটাল ক্যাম্পেইন — ভলিউম #4",
+      "categoryId": "ai_video",
+      "categoryLabel": "AI ভিডিও বিজ্ঞাপন",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "src": "demos/ai-video-1.mp4",
+      "thumbnail": "demos/thumb-ai-video-1.jpg",
+      "durationSec": 60,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1976,
+        "comments": 750,
+        "shares": 1238,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-04-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-04-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-05",
+      "index": 5,
+      "title": "ডকুমেন্টারি ভিডিও — ভোটের মাঠের প্রোমো ভিডিও — নমুনা #5",
+      "categoryId": "documentary",
+      "categoryLabel": "ডকুমেন্টারি ভিডিও",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "src": "demos/documentary-1.mp4",
+      "thumbnail": "demos/thumb-documentary-1.jpg",
+      "durationSec": 30,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2050,
+        "comments": 828,
+        "shares": 1046,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-05-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-05-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-06",
+      "index": 6,
+      "title": "অডিও গান (রিলস প্রিভিউ) — গোল্ড ও নেভি থিম এডিট — এপিসোড #6",
+      "categoryId": "audio_song",
+      "categoryLabel": "অডিও গান (রিলস প্রিভিউ)",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "src": "demos/audio-song-1.mp4",
+      "thumbnail": "demos/thumb-audio-song-1.jpg",
+      "durationSec": 35,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1670,
+        "comments": 852,
+        "shares": 1045,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-06-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-06-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-07",
+      "index": 7,
+      "title": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ) — মাঠপর্যায়ের বার্তা প্রচার — ডেমো #7",
+      "categoryId": "miking",
+      "categoryLabel": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ)",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "src": "demos/miking-1.mp4",
+      "thumbnail": "demos/thumb-miking-1.jpg",
+      "durationSec": 25,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1427,
+        "comments": 741,
+        "shares": 1136,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-07-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-07-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-08",
+      "index": 8,
+      "title": "ভিডিও গান — প্রার্থীর পরিচিতি প্রোমো — পার্ট #8",
+      "categoryId": "video_song",
+      "categoryLabel": "ভিডিও গান",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "src": "demos/video-song-2.mp4",
+      "thumbnail": "demos/thumb-video-song-2.jpg",
+      "durationSec": 60,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2421,
+        "comments": 921,
+        "shares": 1016,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-08-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-08-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-09",
+      "index": 9,
+      "title": "মোশন গ্রাফিক্স বিজ্ঞাপন — সংক্ষিপ্ত সোশ্যাল মিডিয়া অ্যাড — শট #9",
+      "categoryId": "motion",
+      "categoryLabel": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "src": "demos/motion-2.mp4",
+      "thumbnail": "demos/thumb-motion-2.jpg",
+      "durationSec": 40,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1350,
+        "comments": 707,
+        "shares": 1114,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-09-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-09-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-10",
+      "index": 10,
+      "title": "ছবি দিয়ে বিজ্ঞাপন — উন্নয়নের অঙ্গীকার — নমুনা ক্লিপ #10",
+      "categoryId": "photo_ad",
+      "categoryLabel": "ছবি দিয়ে বিজ্ঞাপন",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "src": "demos/photo-ad-2.mp4",
+      "thumbnail": "demos/thumb-photo-ad-2.jpg",
+      "durationSec": 40,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1471,
+        "comments": 833,
+        "shares": 1220,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-10-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-10-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-11",
+      "index": 11,
+      "title": "AI ভিডিও বিজ্ঞাপন — এলাকার স্বপ্নের গান — ডেমো #11",
+      "categoryId": "ai_video",
+      "categoryLabel": "AI ভিডিও বিজ্ঞাপন",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "src": "demos/ai-video-2.mp4",
+      "thumbnail": "demos/thumb-ai-video-2.jpg",
+      "durationSec": 25,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1989,
+        "comments": 904,
+        "shares": 991,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-11-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-11-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-12",
+      "index": 12,
+      "title": "ডকুমেন্টারি ভিডিও — জনতার কণ্ঠে প্রচারণা — রিল #12",
+      "categoryId": "documentary",
+      "categoryLabel": "ডকুমেন্টারি ভিডিও",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "src": "demos/documentary-2.mp4",
+      "thumbnail": "demos/thumb-documentary-2.jpg",
+      "durationSec": 60,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2387,
+        "comments": 873,
+        "shares": 1165,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-12-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-12-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-13",
+      "index": 13,
+      "title": "অডিও গান (রিলস প্রিভিউ) — আধুনিক ডিজিটাল ক্যাম্পেইন — ভলিউম #13",
+      "categoryId": "audio_song",
+      "categoryLabel": "অডিও গান (রিলস প্রিভিউ)",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "src": "demos/audio-song-2.mp4",
+      "thumbnail": "demos/thumb-audio-song-2.jpg",
+      "durationSec": 35,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1654,
+        "comments": 832,
+        "shares": 1047,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-13-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-13-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-14",
+      "index": 14,
+      "title": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ) — ভোটের মাঠের প্রোমো ভিডিও — নমুনা #14",
+      "categoryId": "miking",
+      "categoryLabel": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ)",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "src": "demos/miking-2.mp4",
+      "thumbnail": "demos/thumb-miking-2.jpg",
+      "durationSec": 28,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2241,
+        "comments": 708,
+        "shares": 1044,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-14-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-14-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-15",
+      "index": 15,
+      "title": "ভিডিও গান — গোল্ড ও নেভি থিম এডিট — এপিসোড #15",
+      "categoryId": "video_song",
+      "categoryLabel": "ভিডিও গান",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "src": "demos/video-song-3.mp4",
+      "thumbnail": "demos/thumb-video-song-3.jpg",
+      "durationSec": 28,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1730,
+        "comments": 826,
+        "shares": 1117,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-15-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-15-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-16",
+      "index": 16,
+      "title": "মোশন গ্রাফিক্স বিজ্ঞাপন — মাঠপর্যায়ের বার্তা প্রচার — ডেমো #16",
+      "categoryId": "motion",
+      "categoryLabel": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "src": "demos/motion-3.mp4",
+      "thumbnail": "demos/thumb-motion-3.jpg",
+      "durationSec": 40,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1615,
+        "comments": 729,
+        "shares": 1009,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-16-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-16-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-17",
+      "index": 17,
+      "title": "ছবি দিয়ে বিজ্ঞাপন — প্রার্থীর পরিচিতি প্রোমো — পার্ট #17",
+      "categoryId": "photo_ad",
+      "categoryLabel": "ছবি দিয়ে বিজ্ঞাপন",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "src": "demos/photo-ad-3.mp4",
+      "thumbnail": "demos/thumb-photo-ad-3.jpg",
+      "durationSec": 28,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2399,
+        "comments": 843,
+        "shares": 1196,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-17-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-17-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-18",
+      "index": 18,
+      "title": "AI ভিডিও বিজ্ঞাপন — সংক্ষিপ্ত সোশ্যাল মিডিয়া অ্যাড — শট #18",
+      "categoryId": "ai_video",
+      "categoryLabel": "AI ভিডিও বিজ্ঞাপন",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "src": "demos/ai-video-3.mp4",
+      "thumbnail": "demos/thumb-ai-video-3.jpg",
+      "durationSec": 60,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1494,
+        "comments": 837,
+        "shares": 1143,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-18-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-18-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-19",
+      "index": 19,
+      "title": "ডকুমেন্টারি ভিডিও — উন্নয়নের অঙ্গীকার — নমুনা ক্লিপ #19",
+      "categoryId": "documentary",
+      "categoryLabel": "ডকুমেন্টারি ভিডিও",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "src": "demos/documentary-3.mp4",
+      "thumbnail": "demos/thumb-documentary-3.jpg",
+      "durationSec": 45,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2089,
+        "comments": 808,
+        "shares": 1079,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-19-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-19-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-20",
+      "index": 20,
+      "title": "অডিও গান (রিলস প্রিভিউ) — এলাকার স্বপ্নের গান — ডেমো #20",
+      "categoryId": "audio_song",
+      "categoryLabel": "অডিও গান (রিলস প্রিভিউ)",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "src": "demos/audio-song-3.mp4",
+      "thumbnail": "demos/thumb-audio-song-3.jpg",
+      "durationSec": 22,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1594,
+        "comments": 938,
+        "shares": 983,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-20-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-20-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-21",
+      "index": 21,
+      "title": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ) — জনতার কণ্ঠে প্রচারণা — রিল #21",
+      "categoryId": "miking",
+      "categoryLabel": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ)",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "src": "demos/miking-3.mp4",
+      "thumbnail": "demos/thumb-miking-3.jpg",
+      "durationSec": 22,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1947,
+        "comments": 770,
+        "shares": 1192,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-21-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-21-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-22",
+      "index": 22,
+      "title": "ভিডিও গান — আধুনিক ডিজিটাল ক্যাম্পেইন — ভলিউম #22",
+      "categoryId": "video_song",
+      "categoryLabel": "ভিডিও গান",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "src": "demos/video-song-4.mp4",
+      "thumbnail": "demos/thumb-video-song-4.jpg",
+      "durationSec": 18,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1828,
+        "comments": 800,
+        "shares": 1060,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-22-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-22-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-23",
+      "index": 23,
+      "title": "মোশন গ্রাফিক্স বিজ্ঞাপন — ভোটের মাঠের প্রোমো ভিডিও — নমুনা #23",
+      "categoryId": "motion",
+      "categoryLabel": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "src": "demos/motion-4.mp4",
+      "thumbnail": "demos/thumb-motion-4.jpg",
+      "durationSec": 18,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1453,
+        "comments": 929,
+        "shares": 1098,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-23-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-23-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-24",
+      "index": 24,
+      "title": "ছবি দিয়ে বিজ্ঞাপন — গোল্ড ও নেভি থিম এডিট — এপিসোড #24",
+      "categoryId": "photo_ad",
+      "categoryLabel": "ছবি দিয়ে বিজ্ঞাপন",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "src": "demos/photo-ad-4.mp4",
+      "thumbnail": "demos/thumb-photo-ad-4.jpg",
+      "durationSec": 45,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2133,
+        "comments": 752,
+        "shares": 1216,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-24-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-24-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-25",
+      "index": 25,
+      "title": "AI ভিডিও বিজ্ঞাপন — মাঠপর্যায়ের বার্তা প্রচার — ডেমো #25",
+      "categoryId": "ai_video",
+      "categoryLabel": "AI ভিডিও বিজ্ঞাপন",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "src": "demos/ai-video-4.mp4",
+      "thumbnail": "demos/thumb-ai-video-4.jpg",
+      "durationSec": 60,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2099,
+        "comments": 811,
+        "shares": 1169,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-25-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-25-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-26",
+      "index": 26,
+      "title": "ডকুমেন্টারি ভিডিও — প্রার্থীর পরিচিতি প্রোমো — পার্ট #26",
+      "categoryId": "documentary",
+      "categoryLabel": "ডকুমেন্টারি ভিডিও",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "src": "demos/documentary-4.mp4",
+      "thumbnail": "demos/thumb-documentary-4.jpg",
+      "durationSec": 52,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1980,
+        "comments": 889,
+        "shares": 1085,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-26-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-26-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-27",
+      "index": 27,
+      "title": "অডিও গান (রিলস প্রিভিউ) — সংক্ষিপ্ত সোশ্যাল মিডিয়া অ্যাড — শট #27",
+      "categoryId": "audio_song",
+      "categoryLabel": "অডিও গান (রিলস প্রিভিউ)",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "src": "demos/audio-song-4.mp4",
+      "thumbnail": "demos/thumb-audio-song-4.jpg",
+      "durationSec": 28,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1853,
+        "comments": 942,
+        "shares": 1209,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-27-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-27-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-28",
+      "index": 28,
+      "title": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ) — উন্নয়নের অঙ্গীকার — নমুনা ক্লিপ #28",
+      "categoryId": "miking",
+      "categoryLabel": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ)",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "src": "demos/miking-4.mp4",
+      "thumbnail": "demos/thumb-miking-4.jpg",
+      "durationSec": 22,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2298,
+        "comments": 874,
+        "shares": 1127,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-28-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-28-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-29",
+      "index": 29,
+      "title": "ভিডিও গান — এলাকার স্বপ্নের গান — ডেমো #29",
+      "categoryId": "video_song",
+      "categoryLabel": "ভিডিও গান",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "src": "demos/video-song-5.mp4",
+      "thumbnail": "demos/thumb-video-song-5.jpg",
+      "durationSec": 30,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1440,
+        "comments": 709,
+        "shares": 1167,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-29-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-29-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-30",
+      "index": 30,
+      "title": "মোশন গ্রাফিক্স বিজ্ঞাপন — জনতার কণ্ঠে প্রচারণা — রিল #30",
+      "categoryId": "motion",
+      "categoryLabel": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "src": "demos/motion-5.mp4",
+      "thumbnail": "demos/thumb-motion-5.jpg",
+      "durationSec": 52,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1663,
+        "comments": 925,
+        "shares": 1021,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-30-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-30-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-31",
+      "index": 31,
+      "title": "ছবি দিয়ে বিজ্ঞাপন — আধুনিক ডিজিটাল ক্যাম্পেইন — ভলিউম #31",
+      "categoryId": "photo_ad",
+      "categoryLabel": "ছবি দিয়ে বিজ্ঞাপন",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "src": "demos/photo-ad-5.mp4",
+      "thumbnail": "demos/thumb-photo-ad-5.jpg",
+      "durationSec": 25,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1685,
+        "comments": 700,
+        "shares": 1195,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-31-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-31-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-32",
+      "index": 32,
+      "title": "AI ভিডিও বিজ্ঞাপন — ভোটের মাঠের প্রোমো ভিডিও — নমুনা #32",
+      "categoryId": "ai_video",
+      "categoryLabel": "AI ভিডিও বিজ্ঞাপন",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "src": "demos/ai-video-5.mp4",
+      "thumbnail": "demos/thumb-ai-video-5.jpg",
+      "durationSec": 18,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1559,
+        "comments": 777,
+        "shares": 1194,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-32-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-32-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-33",
+      "index": 33,
+      "title": "ডকুমেন্টারি ভিডিও — গোল্ড ও নেভি থিম এডিট — এপিসোড #33",
+      "categoryId": "documentary",
+      "categoryLabel": "ডকুমেন্টারি ভিডিও",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "src": "demos/documentary-5.mp4",
+      "thumbnail": "demos/thumb-documentary-5.jpg",
+      "durationSec": 22,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1683,
+        "comments": 743,
+        "shares": 958,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-33-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-33-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-34",
+      "index": 34,
+      "title": "অডিও গান (রিলস প্রিভিউ) — মাঠপর্যায়ের বার্তা প্রচার — ডেমো #34",
+      "categoryId": "audio_song",
+      "categoryLabel": "অডিও গান (রিলস প্রিভিউ)",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "src": "demos/audio-song-5.mp4",
+      "thumbnail": "demos/thumb-audio-song-5.jpg",
+      "durationSec": 28,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1542,
+        "comments": 878,
+        "shares": 986,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-34-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-34-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-35",
+      "index": 35,
+      "title": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ) — প্রার্থীর পরিচিতি প্রোমো — পার্ট #35",
+      "categoryId": "miking",
+      "categoryLabel": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ)",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "src": "demos/miking-5.mp4",
+      "thumbnail": "demos/thumb-miking-5.jpg",
+      "durationSec": 22,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1870,
+        "comments": 782,
+        "shares": 1027,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-35-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-35-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-36",
+      "index": 36,
+      "title": "ভিডিও গান — সংক্ষিপ্ত সোশ্যাল মিডিয়া অ্যাড — শট #36",
+      "categoryId": "video_song",
+      "categoryLabel": "ভিডিও গান",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "src": "demos/video-song-6.mp4",
+      "thumbnail": "demos/thumb-video-song-6.jpg",
+      "durationSec": 60,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1972,
+        "comments": 721,
+        "shares": 1088,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-36-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-36-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-37",
+      "index": 37,
+      "title": "মোশন গ্রাফিক্স বিজ্ঞাপন — উন্নয়নের অঙ্গীকার — নমুনা ক্লিপ #37",
+      "categoryId": "motion",
+      "categoryLabel": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "src": "demos/motion-6.mp4",
+      "thumbnail": "demos/thumb-motion-6.jpg",
+      "durationSec": 60,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2111,
+        "comments": 778,
+        "shares": 1229,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-37-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-37-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-38",
+      "index": 38,
+      "title": "ছবি দিয়ে বিজ্ঞাপন — এলাকার স্বপ্নের গান — ডেমো #38",
+      "categoryId": "photo_ad",
+      "categoryLabel": "ছবি দিয়ে বিজ্ঞাপন",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "src": "demos/photo-ad-6.mp4",
+      "thumbnail": "demos/thumb-photo-ad-6.jpg",
+      "durationSec": 28,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2332,
+        "comments": 932,
+        "shares": 1101,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-38-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-38-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-39",
+      "index": 39,
+      "title": "AI ভিডিও বিজ্ঞাপন — জনতার কণ্ঠে প্রচারণা — রিল #39",
+      "categoryId": "ai_video",
+      "categoryLabel": "AI ভিডিও বিজ্ঞাপন",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "src": "demos/ai-video-6.mp4",
+      "thumbnail": "demos/thumb-ai-video-6.jpg",
+      "durationSec": 60,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2225,
+        "comments": 909,
+        "shares": 954,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-39-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-39-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-40",
+      "index": 40,
+      "title": "ডকুমেন্টারি ভিডিও — আধুনিক ডিজিটাল ক্যাম্পেইন — ভলিউম #40",
+      "categoryId": "documentary",
+      "categoryLabel": "ডকুমেন্টারি ভিডিও",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "src": "demos/documentary-6.mp4",
+      "thumbnail": "demos/thumb-documentary-6.jpg",
+      "durationSec": 35,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1918,
+        "comments": 868,
+        "shares": 1086,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-40-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-40-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-41",
+      "index": 41,
+      "title": "অডিও গান (রিলস প্রিভিউ) — ভোটের মাঠের প্রোমো ভিডিও — নমুনা #41",
+      "categoryId": "audio_song",
+      "categoryLabel": "অডিও গান (রিলস প্রিভিউ)",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "src": "demos/audio-song-6.mp4",
+      "thumbnail": "demos/thumb-audio-song-6.jpg",
+      "durationSec": 22,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2091,
+        "comments": 780,
+        "shares": 1223,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-41-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-41-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-42",
+      "index": 42,
+      "title": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ) — গোল্ড ও নেভি থিম এডিট — এপিসোড #42",
+      "categoryId": "miking",
+      "categoryLabel": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ)",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "src": "demos/miking-6.mp4",
+      "thumbnail": "demos/thumb-miking-6.jpg",
+      "durationSec": 22,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1524,
+        "comments": 919,
+        "shares": 1008,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-42-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-42-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-43",
+      "index": 43,
+      "title": "ভিডিও গান — মাঠপর্যায়ের বার্তা প্রচার — ডেমো #43",
+      "categoryId": "video_song",
+      "categoryLabel": "ভিডিও গান",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "src": "demos/video-song-7.mp4",
+      "thumbnail": "demos/thumb-video-song-7.jpg",
+      "durationSec": 22,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2027,
+        "comments": 733,
+        "shares": 1081,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-43-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-43-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-44",
+      "index": 44,
+      "title": "মোশন গ্রাফিক্স বিজ্ঞাপন — প্রার্থীর পরিচিতি প্রোমো — পার্ট #44",
+      "categoryId": "motion",
+      "categoryLabel": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "src": "demos/motion-7.mp4",
+      "thumbnail": "demos/thumb-motion-7.jpg",
+      "durationSec": 22,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2409,
+        "comments": 944,
+        "shares": 1065,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-44-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-44-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-45",
+      "index": 45,
+      "title": "ছবি দিয়ে বিজ্ঞাপন — সংক্ষিপ্ত সোশ্যাল মিডিয়া অ্যাড — শট #45",
+      "categoryId": "photo_ad",
+      "categoryLabel": "ছবি দিয়ে বিজ্ঞাপন",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "src": "demos/photo-ad-7.mp4",
+      "thumbnail": "demos/thumb-photo-ad-7.jpg",
+      "durationSec": 22,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1525,
+        "comments": 763,
+        "shares": 1201,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-45-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-45-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-46",
+      "index": 46,
+      "title": "AI ভিডিও বিজ্ঞাপন — উন্নয়নের অঙ্গীকার — নমুনা ক্লিপ #46",
+      "categoryId": "ai_video",
+      "categoryLabel": "AI ভিডিও বিজ্ঞাপন",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "src": "demos/ai-video-7.mp4",
+      "thumbnail": "demos/thumb-ai-video-7.jpg",
+      "durationSec": 45,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2179,
+        "comments": 859,
+        "shares": 985,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-46-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-46-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-47",
+      "index": 47,
+      "title": "ডকুমেন্টারি ভিডিও — এলাকার স্বপ্নের গান — ডেমো #47",
+      "categoryId": "documentary",
+      "categoryLabel": "ডকুমেন্টারি ভিডিও",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "src": "demos/documentary-7.mp4",
+      "thumbnail": "demos/thumb-documentary-7.jpg",
+      "durationSec": 28,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2484,
+        "comments": 922,
+        "shares": 1227,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-47-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-47-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-48",
+      "index": 48,
+      "title": "অডিও গান (রিলস প্রিভিউ) — জনতার কণ্ঠে প্রচারণা — রিল #48",
+      "categoryId": "audio_song",
+      "categoryLabel": "অডিও গান (রিলস প্রিভিউ)",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "src": "demos/audio-song-7.mp4",
+      "thumbnail": "demos/thumb-audio-song-7.jpg",
+      "durationSec": 35,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1703,
+        "comments": 711,
+        "shares": 1111,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-48-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-48-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-49",
+      "index": 49,
+      "title": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ) — আধুনিক ডিজিটাল ক্যাম্পেইন — ভলিউম #49",
+      "categoryId": "miking",
+      "categoryLabel": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ)",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "src": "demos/miking-7.mp4",
+      "thumbnail": "demos/thumb-miking-7.jpg",
+      "durationSec": 52,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1565,
+        "comments": 884,
+        "shares": 1207,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-49-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-49-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-50",
+      "index": 50,
+      "title": "ভিডিও গান — ভোটের মাঠের প্রোমো ভিডিও — নমুনা #50",
+      "categoryId": "video_song",
+      "categoryLabel": "ভিডিও গান",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "src": "demos/video-song-8.mp4",
+      "thumbnail": "demos/thumb-video-song-8.jpg",
+      "durationSec": 40,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2196,
+        "comments": 723,
+        "shares": 1202,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-50-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-50-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-51",
+      "index": 51,
+      "title": "মোশন গ্রাফিক্স বিজ্ঞাপন — গোল্ড ও নেভি থিম এডিট — এপিসোড #51",
+      "categoryId": "motion",
+      "categoryLabel": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "src": "demos/motion-8.mp4",
+      "thumbnail": "demos/thumb-motion-8.jpg",
+      "durationSec": 18,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1673,
+        "comments": 855,
+        "shares": 969,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-51-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-51-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-52",
+      "index": 52,
+      "title": "ছবি দিয়ে বিজ্ঞাপন — মাঠপর্যায়ের বার্তা প্রচার — ডেমো #52",
+      "categoryId": "photo_ad",
+      "categoryLabel": "ছবি দিয়ে বিজ্ঞাপন",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "src": "demos/photo-ad-8.mp4",
+      "thumbnail": "demos/thumb-photo-ad-8.jpg",
+      "durationSec": 60,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2416,
+        "comments": 798,
+        "shares": 1157,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-52-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-52-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-53",
+      "index": 53,
+      "title": "AI ভিডিও বিজ্ঞাপন — প্রার্থীর পরিচিতি প্রোমো — পার্ট #53",
+      "categoryId": "ai_video",
+      "categoryLabel": "AI ভিডিও বিজ্ঞাপন",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "src": "demos/ai-video-8.mp4",
+      "thumbnail": "demos/thumb-ai-video-8.jpg",
+      "durationSec": 25,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2262,
+        "comments": 923,
+        "shares": 1123,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-53-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-53-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-54",
+      "index": 54,
+      "title": "ডকুমেন্টারি ভিডিও — সংক্ষিপ্ত সোশ্যাল মিডিয়া অ্যাড — শট #54",
+      "categoryId": "documentary",
+      "categoryLabel": "ডকুমেন্টারি ভিডিও",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "src": "demos/documentary-8.mp4",
+      "thumbnail": "demos/thumb-documentary-8.jpg",
+      "durationSec": 52,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2031,
+        "comments": 719,
+        "shares": 1112,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-54-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-54-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-55",
+      "index": 55,
+      "title": "অডিও গান (রিলস প্রিভিউ) — উন্নয়নের অঙ্গীকার — নমুনা ক্লিপ #55",
+      "categoryId": "audio_song",
+      "categoryLabel": "অডিও গান (রিলস প্রিভিউ)",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "src": "demos/audio-song-8.mp4",
+      "thumbnail": "demos/thumb-audio-song-8.jpg",
+      "durationSec": 18,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2214,
+        "comments": 853,
+        "shares": 1215,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-55-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-55-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-56",
+      "index": 56,
+      "title": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ) — এলাকার স্বপ্নের গান — ডেমো #56",
+      "categoryId": "miking",
+      "categoryLabel": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ)",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "src": "demos/miking-8.mp4",
+      "thumbnail": "demos/thumb-miking-8.jpg",
+      "durationSec": 18,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1292,
+        "comments": 759,
+        "shares": 1053,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-56-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-56-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-57",
+      "index": 57,
+      "title": "ভিডিও গান — জনতার কণ্ঠে প্রচারণা — রিল #57",
+      "categoryId": "video_song",
+      "categoryLabel": "ভিডিও গান",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "src": "demos/video-song-9.mp4",
+      "thumbnail": "demos/thumb-video-song-9.jpg",
+      "durationSec": 45,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1450,
+        "comments": 894,
+        "shares": 950,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-57-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-57-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-58",
+      "index": 58,
+      "title": "মোশন গ্রাফিক্স বিজ্ঞাপন — আধুনিক ডিজিটাল ক্যাম্পেইন — ভলিউম #58",
+      "categoryId": "motion",
+      "categoryLabel": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "src": "demos/motion-9.mp4",
+      "thumbnail": "demos/thumb-motion-9.jpg",
+      "durationSec": 18,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2058,
+        "comments": 854,
+        "shares": 1119,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-58-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-58-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-59",
+      "index": 59,
+      "title": "ছবি দিয়ে বিজ্ঞাপন — ভোটের মাঠের প্রোমো ভিডিও — নমুনা #59",
+      "categoryId": "photo_ad",
+      "categoryLabel": "ছবি দিয়ে বিজ্ঞাপন",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "src": "demos/photo-ad-9.mp4",
+      "thumbnail": "demos/thumb-photo-ad-9.jpg",
+      "durationSec": 35,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1921,
+        "comments": 863,
+        "shares": 1152,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-59-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-59-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-60",
+      "index": 60,
+      "title": "AI ভিডিও বিজ্ঞাপন — গোল্ড ও নেভি থিম এডিট — এপিসোড #60",
+      "categoryId": "ai_video",
+      "categoryLabel": "AI ভিডিও বিজ্ঞাপন",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "src": "demos/ai-video-9.mp4",
+      "thumbnail": "demos/thumb-ai-video-9.jpg",
+      "durationSec": 28,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2188,
+        "comments": 781,
+        "shares": 1043,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-60-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-60-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-61",
+      "index": 61,
+      "title": "ডকুমেন্টারি ভিডিও — মাঠপর্যায়ের বার্তা প্রচার — ডেমো #61",
+      "categoryId": "documentary",
+      "categoryLabel": "ডকুমেন্টারি ভিডিও",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "src": "demos/documentary-9.mp4",
+      "thumbnail": "demos/thumb-documentary-9.jpg",
+      "durationSec": 45,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1388,
+        "comments": 734,
+        "shares": 1241,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-61-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-61-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-62",
+      "index": 62,
+      "title": "অডিও গান (রিলস প্রিভিউ) — প্রার্থীর পরিচিতি প্রোমো — পার্ট #62",
+      "categoryId": "audio_song",
+      "categoryLabel": "অডিও গান (রিলস প্রিভিউ)",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "src": "demos/audio-song-9.mp4",
+      "thumbnail": "demos/thumb-audio-song-9.jpg",
+      "durationSec": 52,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 2300,
+        "comments": 817,
+        "shares": 1110,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-62-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-62-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    },
+    {
+      "id": "vid-demo-63",
+      "index": 63,
+      "title": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ) — সংক্ষিপ্ত সোশ্যাল মিডিয়া অ্যাড — শট #63",
+      "categoryId": "miking",
+      "categoryLabel": "মাইকিং বিজ্ঞাপন (রিলস প্রিভিউ)",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "src": "demos/miking-9.mp4",
+      "thumbnail": "demos/thumb-miking-9.jpg",
+      "durationSec": 30,
+      "isDemoData": true,
+      "demoBadge": "নমুনা ডেটা",
+      "counterNotice": "এই Like, Comment ও Share সংখ্যাগুলো সম্পূর্ণ নমুনা (Demo Counter)।",
+      "stats": {
+        "likes": 1938,
+        "comments": 732,
+        "shares": 1135,
+        "likesIsDemo": true,
+        "commentsIsDemo": true,
+        "sharesIsDemo": true
+      },
+      "sampleComments": [
+        {
+          "id": "sc-63-1",
+          "author": "নমুনা দর্শক ১",
+          "text": "খুব পরিষ্কার সাউন্ড আর দারুণ উপস্থাপনা (নমুনা মন্তব্য)।",
+          "isDemo": true
+        },
+        {
+          "id": "sc-63-2",
+          "author": "নমুনা দর্শক ২",
+          "text": "রঙের সমন্বয় ও এডিটিং মান বেশ প্রফেশনাল (নমুনা মন্তব্য)।",
+          "isDemo": true
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-demo-001",
+      "name": "মো. রফিকুল ইসলাম (নমুনা)",
+      "location": "ঢাকা",
+      "rating": 5,
+      "comment": "কাজের মান সত্যিই প্রশংসনীয়। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-12-20",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-002",
+      "name": "আবদুল করিম (নমুনা)",
+      "location": "ময়মনসিংহ",
+      "rating": 4,
+      "comment": "খরচ তুলনামূলক সাশ্রয়ী এবং সার্ভিস খুব গোছানো। অগ্রিম ও বাকি পেমেন্টের হিসাব খুব স্বচ্ছ ছিল। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-12-17",
+      "serviceId": "miking_duet",
+      "serviceName": "ডুয়েট মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-003",
+      "name": "কামরুল হাসান (নমুনা)",
+      "location": "ফরিদপুর",
+      "rating": 5,
+      "comment": "মাত্র ২০% অগ্রিমে কাজ শুরু করতে পেরে নিশ্চিন্ত ছিলাম। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-12-14",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-004",
+      "name": "মো. জাহিদুল আলম (নমুনা)",
+      "location": "নরসিংদী",
+      "rating": 5,
+      "comment": "গানের কথা ও সুরের সমন্বয় বেশ ভালো হয়েছে। অন্য কোনো স্টুডিওর তুলনায় এখানকার কমিউনিকেশন দ্রুত। প্রচারণার কাজের জন্য অন্যদেরও সাজেস্ট করবো।",
+      "date": "2026-12-11",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-005",
+      "name": "ফারহানা আক্তার (নমুনা)",
+      "location": "চট্টগ্রাম",
+      "rating": 4,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। রিলস ও ফুল HD দুটি ফরম্যাটেই ভালো রেজোলিউশন পেয়েছি। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-12-08",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-006",
+      "name": "নাজমুল হক (নমুনা)",
+      "location": "কুমিল্লা",
+      "rating": 5,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। অগ্রিম ও বাকি পেমেন্টের হিসাব খুব স্বচ্ছ ছিল। ভালো সার্ভিস অব্যাহত থাকুক।",
+      "date": "2026-12-10",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-007",
+      "name": "মো. সোহেল রানা (নমুনা)",
+      "location": "ফেনী",
+      "rating": 5,
+      "comment": "কাস্টম স্ক্রিপ্ট ও নাম-প্রতীক ঠিকমতো বসানো হয়েছে। প্রথমবার অর্ডার করেও পুরো প্রক্রিয়াটি খুব সহজ মনে হয়েছে। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-12-07",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-008",
+      "name": "সাইফুল ইসলাম (নমুনা)",
+      "location": "ব্রাহ্মণবাড়িয়া",
+      "rating": 4,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। রিলস ও ফুল HD দুটি ফরম্যাটেই ভালো রেজোলিউশন পেয়েছি। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-12-04",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-009",
+      "name": "তানভীর আহমেদ (নমুনা)",
+      "location": "রাজশাহী",
+      "rating": 5,
+      "comment": "এলাকার প্রচারণায় আমাদের টিম সবাই এটি পছন্দ করেছে। রিলস ও ফুল HD দুটি ফরম্যাটেই ভালো রেজোলিউশন পেয়েছি। প্রচারণার কাজের জন্য অন্যদেরও সাজেস্ট করবো।",
+      "date": "2026-12-01",
+      "serviceId": "caller_tune",
+      "serviceName": "কলার টিউন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-010",
+      "name": "মাহমুদুল হাসান (নমুনা)",
+      "location": "নারায়ণগঞ্জ",
+      "rating": 4,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-11-28",
+      "serviceId": "poster",
+      "serviceName": "পোস্টার ডিজাইন ও লোকেশন ভিত্তিক প্রচারণা",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-011",
+      "name": "মো. আশরাফুল (নমুনা)",
+      "location": "কক্সবাজার",
+      "rating": 5,
+      "comment": "নির্ধারিত সময়ের আগেই ডেলিভারি পেয়েছি। মোবাইলে পাঠানোর পর এক ক্লিকেই ডাউনলোড ও ব্যবহার করা গেছে। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-11-30",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-012",
+      "name": "সাদিয়া সুলতানা (নমুনা)",
+      "location": "মাদারীপুর",
+      "rating": 4,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। অগ্রিম ও বাকি পেমেন্টের হিসাব খুব স্বচ্ছ ছিল। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-11-27",
+      "serviceId": "miking_duet",
+      "serviceName": "ডুয়েট মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-013",
+      "name": "মাসুদ পারভেজ (নমুনা)",
+      "location": "সিলেট",
+      "rating": 5,
+      "comment": "এলাকার প্রচারণায় আমাদের টিম সবাই এটি পছন্দ করেছে। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-11-24",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-014",
+      "name": "শাহিন আলম (নমুনা)",
+      "location": "বগুড়া",
+      "rating": 3,
+      "comment": "গানের কথা ও সুরের সমন্বয় বেশ ভালো হয়েছে। প্রথমবার অর্ডার করেও পুরো প্রক্রিয়াটি খুব সহজ মনে হয়েছে। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-11-21",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-015",
+      "name": "মো. ইব্রাহিম খলিল (নমুনা)",
+      "location": "পাবনা",
+      "rating": 5,
+      "comment": "নির্ধারিত সময়ের আগেই ডেলিভারি পেয়েছি। প্রথমবার অর্ডার করেও পুরো প্রক্রিয়াটি খুব সহজ মনে হয়েছে। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-11-18",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-016",
+      "name": "জাকির হোসেন (নমুনা)",
+      "location": "জামালপুর",
+      "rating": 4,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। প্রচারণার কাজের জন্য অন্যদেরও সাজেস্ট করবো।",
+      "date": "2026-11-20",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-017",
+      "name": "নুরুল আমিন (নমুনা)",
+      "location": "বরিশাল",
+      "rating": 5,
+      "comment": "গানের কথা ও সুরের সমন্বয় বেশ ভালো হয়েছে। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-11-17",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-018",
+      "name": "মো. আরিফুল ইসলাম (নমুনা)",
+      "location": "যশোর",
+      "rating": 5,
+      "comment": "এলাকার প্রচারণায় আমাদের টিম সবাই এটি পছন্দ করেছে। ডুয়েট কণ্ঠের ব্যালেন্স ও ব্যাকগ্রাউন্ড মিউজিক খুব প্রফেশনাল ছিল। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-11-14",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-019",
+      "name": "রেজাউল করিম (নমুনা)",
+      "location": "কুষ্টিয়া",
+      "rating": 4,
+      "comment": "ডিজাইনের কালার আর ফন্ট নির্বাচন দারুণ লেগেছে। ডুয়েট কণ্ঠের ব্যালেন্স ও ব্যাকগ্রাউন্ড মিউজিক খুব প্রফেশনাল ছিল। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-11-11",
+      "serviceId": "caller_tune",
+      "serviceName": "কলার টিউন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-020",
+      "name": "তৌহিদুল ইসলাম (নমুনা)",
+      "location": "পটুয়াখালী",
+      "rating": 5,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। অফারের ৩০% ছাড় পেয়ে দারুণ উপকার হয়েছে।",
+      "date": "2026-11-08",
+      "serviceId": "poster",
+      "serviceName": "পোস্টার ডিজাইন ও লোকেশন ভিত্তিক প্রচারণা",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-021",
+      "name": "শারমিন জাহান (নমুনা)",
+      "location": "রংপুর",
+      "rating": 5,
+      "comment": "মাত্র ২০% অগ্রিমে কাজ শুরু করতে পেরে নিশ্চিন্ত ছিলাম। মোবাইলে পাঠানোর পর এক ক্লিকেই ডাউনলোড ও ব্যবহার করা গেছে। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-11-10",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-022",
+      "name": "মো. মনিরুজ্জামান (নমুনা)",
+      "location": "ফরিদপুর",
+      "rating": 4,
+      "comment": "গানের কথা ও সুরের সমন্বয় বেশ ভালো হয়েছে। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-11-07",
+      "serviceId": "miking_duet",
+      "serviceName": "ডুয়েট মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-023",
+      "name": "কাজী নাসির (নমুনা)",
+      "location": "ঝিনাইদহ",
+      "rating": 5,
+      "comment": "ডিজাইনের কালার আর ফন্ট নির্বাচন দারুণ লেগেছে। অগ্রিম ও বাকি পেমেন্টের হিসাব খুব স্বচ্ছ ছিল। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-11-04",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-024",
+      "name": "ইসমাইল হোসেন (নমুনা)",
+      "location": "ঢাকা",
+      "rating": 4,
+      "comment": "এলাকার প্রচারণায় আমাদের টিম সবাই এটি পছন্দ করেছে। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। অফারের ৩০% ছাড় পেয়ে দারুণ উপকার হয়েছে।",
+      "date": "2026-11-01",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-025",
+      "name": "মেহেদী হাসান (নমুনা)",
+      "location": "কুমিল্লা",
+      "rating": 5,
+      "comment": "নির্ধারিত সময়ের আগেই ডেলিভারি পেয়েছি। রিলস ও ফুল HD দুটি ফরম্যাটেই ভালো রেজোলিউশন পেয়েছি। অফারের ৩০% ছাড় পেয়ে দারুণ উপকার হয়েছে।",
+      "date": "2026-10-29",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-026",
+      "name": "মো. ইমরান হোসেন (নমুনা)",
+      "location": "নোয়াখালী",
+      "rating": 4,
+      "comment": "কাস্টম স্ক্রিপ্ট ও নাম-প্রতীক ঠিকমতো বসানো হয়েছে। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-10-31",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-027",
+      "name": "আল-আমিন শেখ (নমুনা)",
+      "location": "নরসিংদী",
+      "rating": 5,
+      "comment": "এলাকার প্রচারণায় আমাদের টিম সবাই এটি পছন্দ করেছে। অন্য কোনো স্টুডিওর তুলনায় এখানকার কমিউনিকেশন দ্রুত। অফারের ৩০% ছাড় পেয়ে দারুণ উপকার হয়েছে।",
+      "date": "2026-10-28",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-028",
+      "name": "হাবিবুর রহমান (নমুনা)",
+      "location": "রাজশাহী",
+      "rating": 3,
+      "comment": "এলাকার প্রচারণায় আমাদের টিম সবাই এটি পছন্দ করেছে। ছোটখাটো একটি সংশোধন বলতেই খুব ধৈর্য নিয়ে ঠিক করে দিয়েছে। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-10-25",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-029",
+      "name": "রোকসানা বেগম (নমুনা)",
+      "location": "গাজীপুর",
+      "rating": 5,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। রিলস ও ফুল HD দুটি ফরম্যাটেই ভালো রেজোলিউশন পেয়েছি। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-10-22",
+      "serviceId": "caller_tune",
+      "serviceName": "কলার টিউন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-030",
+      "name": "আব্দুল্লাহ আল মামুন (নমুনা)",
+      "location": "ফেনী",
+      "rating": 4,
+      "comment": "কাস্টম স্ক্রিপ্ট ও নাম-প্রতীক ঠিকমতো বসানো হয়েছে। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-10-19",
+      "serviceId": "poster",
+      "serviceName": "পোস্টার ডিজাইন ও লোকেশন ভিত্তিক প্রচারণা",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-031",
+      "name": "মো. বিল্লাল হোসেন (নমুনা)",
+      "location": "মাদারীপুর",
+      "rating": 5,
+      "comment": "ডিজাইনের কালার আর ফন্ট নির্বাচন দারুণ লেগেছে। রিলস ও ফুল HD দুটি ফরম্যাটেই ভালো রেজোলিউশন পেয়েছি। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-10-21",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-032",
+      "name": "সোহানুর রহমান (নমুনা)",
+      "location": "খুলনা",
+      "rating": 5,
+      "comment": "ডিজাইনের কালার আর ফন্ট নির্বাচন দারুণ লেগেছে। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-10-18",
+      "serviceId": "miking_duet",
+      "serviceName": "ডুয়েট মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-033",
+      "name": "খালিদ সাইফুল্লাহ (নমুনা)",
+      "location": "নারায়ণগঞ্জ",
+      "rating": 4,
+      "comment": "নির্ধারিত সময়ের আগেই ডেলিভারি পেয়েছি। ডুয়েট কণ্ঠের ব্যালেন্স ও ব্যাকগ্রাউন্ড মিউজিক খুব প্রফেশনাল ছিল। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-10-15",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-034",
+      "name": "মো. শফিকুল ইসলাম (নমুনা)",
+      "location": "পাবনা",
+      "rating": 5,
+      "comment": "নির্ধারিত সময়ের আগেই ডেলিভারি পেয়েছি। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। অফারের ৩০% ছাড় পেয়ে দারুণ উপকার হয়েছে।",
+      "date": "2026-10-12",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-035",
+      "name": "তারেক আজিজ (নমুনা)",
+      "location": "সাতক্ষীরা",
+      "rating": 5,
+      "comment": "কাস্টম স্ক্রিপ্ট ও নাম-প্রতীক ঠিকমতো বসানো হয়েছে। ছোটখাটো একটি সংশোধন বলতেই খুব ধৈর্য নিয়ে ঠিক করে দিয়েছে। অফারের ৩০% ছাড় পেয়ে দারুণ উপকার হয়েছে।",
+      "date": "2026-10-09",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-036",
+      "name": "মিজানুর রহমান (নমুনা)",
+      "location": "সিলেট",
+      "rating": 4,
+      "comment": "ডিজাইনের কালার আর ফন্ট নির্বাচন দারুণ লেগেছে। ডুয়েট কণ্ঠের ব্যালেন্স ও ব্যাকগ্রাউন্ড মিউজিক খুব প্রফেশনাল ছিল। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-10-11",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-037",
+      "name": "রাবেয়া খাতুন (নমুনা)",
+      "location": "যশোর",
+      "rating": 5,
+      "comment": "কাস্টম স্ক্রিপ্ট ও নাম-প্রতীক ঠিকমতো বসানো হয়েছে। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-10-08",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-038",
+      "name": "আবু বকর সিদ্দিক (নমুনা)",
+      "location": "দিনাজপুর",
+      "rating": 4,
+      "comment": "এলাকার প্রচারণায় আমাদের টিম সবাই এটি পছন্দ করেছে। প্রথমবার অর্ডার করেও পুরো প্রক্রিয়াটি খুব সহজ মনে হয়েছে। ভালো সার্ভিস অব্যাহত থাকুক।",
+      "date": "2026-10-05",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-039",
+      "name": "মো. সজীব মিয়া (নমুনা)",
+      "location": "জামালপুর",
+      "rating": 5,
+      "comment": "মাত্র ২০% অগ্রিমে কাজ শুরু করতে পেরে নিশ্চিন্ত ছিলাম। ডুয়েট কণ্ঠের ব্যালেন্স ও ব্যাকগ্রাউন্ড মিউজিক খুব প্রফেশনাল ছিল। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-10-02",
+      "serviceId": "caller_tune",
+      "serviceName": "কলার টিউন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-040",
+      "name": "শামীম রেজা (নমুনা)",
+      "location": "রংপুর",
+      "rating": 4,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। অন্য কোনো স্টুডিওর তুলনায় এখানকার কমিউনিকেশন দ্রুত। ভালো সার্ভিস অব্যাহত থাকুক।",
+      "date": "2026-09-29",
+      "serviceId": "poster",
+      "serviceName": "পোস্টার ডিজাইন ও লোকেশন ভিত্তিক প্রচারণা",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-041",
+      "name": "মো. রফিকুল ইসলাম (নমুনা)",
+      "location": "টাঙ্গাইল",
+      "rating": 5,
+      "comment": "ডিজাইনের কালার আর ফন্ট নির্বাচন দারুণ লেগেছে। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-10-01",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-042",
+      "name": "আবদুল করিম (নমুনা)",
+      "location": "কুষ্টিয়া",
+      "rating": 3,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-09-28",
+      "serviceId": "miking_duet",
+      "serviceName": "ডুয়েট মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-043",
+      "name": "কামরুল হাসান (নমুনা)",
+      "location": "ঢাকা",
+      "rating": 5,
+      "comment": "খরচ তুলনামূলক সাশ্রয়ী এবং সার্ভিস খুব গোছানো। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-09-25",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-044",
+      "name": "মো. জাহিদুল আলম (নমুনা)",
+      "location": "ময়মনসিংহ",
+      "rating": 4,
+      "comment": "মাত্র ২০% অগ্রিমে কাজ শুরু করতে পেরে নিশ্চিন্ত ছিলাম। প্রথমবার অর্ডার করেও পুরো প্রক্রিয়াটি খুব সহজ মনে হয়েছে। অফারের ৩০% ছাড় পেয়ে দারুণ উপকার হয়েছে।",
+      "date": "2026-09-22",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-045",
+      "name": "ফারহানা আক্তার (নমুনা)",
+      "location": "ফরিদপুর",
+      "rating": 5,
+      "comment": "গানের কথা ও সুরের সমন্বয় বেশ ভালো হয়েছে। প্রথমবার অর্ডার করেও পুরো প্রক্রিয়াটি খুব সহজ মনে হয়েছে। অফারের ৩০% ছাড় পেয়ে দারুণ উপকার হয়েছে।",
+      "date": "2026-09-19",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-046",
+      "name": "নাজমুল হক (নমুনা)",
+      "location": "নরসিংদী",
+      "rating": 5,
+      "comment": "খরচ তুলনামূলক সাশ্রয়ী এবং সার্ভিস খুব গোছানো। অন্য কোনো স্টুডিওর তুলনায় এখানকার কমিউনিকেশন দ্রুত। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-09-21",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-047",
+      "name": "মো. সোহেল রানা (নমুনা)",
+      "location": "চট্টগ্রাম",
+      "rating": 4,
+      "comment": "গানের কথা ও সুরের সমন্বয় বেশ ভালো হয়েছে। প্রথমবার অর্ডার করেও পুরো প্রক্রিয়াটি খুব সহজ মনে হয়েছে। প্রচারণার কাজের জন্য অন্যদেরও সাজেস্ট করবো।",
+      "date": "2026-09-18",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-048",
+      "name": "সাইফুল ইসলাম (নমুনা)",
+      "location": "কুমিল্লা",
+      "rating": 5,
+      "comment": "কাস্টম স্ক্রিপ্ট ও নাম-প্রতীক ঠিকমতো বসানো হয়েছে। প্রথমবার অর্ডার করেও পুরো প্রক্রিয়াটি খুব সহজ মনে হয়েছে। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-09-15",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-049",
+      "name": "তানভীর আহমেদ (নমুনা)",
+      "location": "ফেনী",
+      "rating": 5,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। ভালো সার্ভিস অব্যাহত থাকুক।",
+      "date": "2026-09-12",
+      "serviceId": "caller_tune",
+      "serviceName": "কলার টিউন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-050",
+      "name": "মাহমুদুল হাসান (নমুনা)",
+      "location": "ব্রাহ্মণবাড়িয়া",
+      "rating": 4,
+      "comment": "গানের কথা ও সুরের সমন্বয় বেশ ভালো হয়েছে। অগ্রিম ও বাকি পেমেন্টের হিসাব খুব স্বচ্ছ ছিল। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-09-09",
+      "serviceId": "poster",
+      "serviceName": "পোস্টার ডিজাইন ও লোকেশন ভিত্তিক প্রচারণা",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-051",
+      "name": "মো. আশরাফুল (নমুনা)",
+      "location": "রাজশাহী",
+      "rating": 5,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। রিলস ও ফুল HD দুটি ফরম্যাটেই ভালো রেজোলিউশন পেয়েছি। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-09-11",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-052",
+      "name": "সাদিয়া সুলতানা (নমুনা)",
+      "location": "নারায়ণগঞ্জ",
+      "rating": 4,
+      "comment": "কাজের মান সত্যিই প্রশংসনীয়। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-09-08",
+      "serviceId": "miking_duet",
+      "serviceName": "ডুয়েট মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-053",
+      "name": "মাসুদ পারভেজ (নমুনা)",
+      "location": "কক্সবাজার",
+      "rating": 5,
+      "comment": "গানের কথা ও সুরের সমন্বয় বেশ ভালো হয়েছে। প্রথমবার অর্ডার করেও পুরো প্রক্রিয়াটি খুব সহজ মনে হয়েছে। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-09-05",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-054",
+      "name": "শাহিন আলম (নমুনা)",
+      "location": "মাদারীপুর",
+      "rating": 4,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। অন্য কোনো স্টুডিওর তুলনায় এখানকার কমিউনিকেশন দ্রুত। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-09-02",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-055",
+      "name": "মো. ইব্রাহিম খলিল (নমুনা)",
+      "location": "সিলেট",
+      "rating": 5,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-08-30",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-056",
+      "name": "জাকির হোসেন (নমুনা)",
+      "location": "বগুড়া",
+      "rating": 3,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। প্রথমবার অর্ডার করেও পুরো প্রক্রিয়াটি খুব সহজ মনে হয়েছে। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-09-01",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-057",
+      "name": "নুরুল আমিন (নমুনা)",
+      "location": "পাবনা",
+      "rating": 5,
+      "comment": "কাজের মান সত্যিই প্রশংসনীয়। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-08-29",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-058",
+      "name": "মো. আরিফুল ইসলাম (নমুনা)",
+      "location": "জামালপুর",
+      "rating": 4,
+      "comment": "মাত্র ২০% অগ্রিমে কাজ শুরু করতে পেরে নিশ্চিন্ত ছিলাম। রিলস ও ফুল HD দুটি ফরম্যাটেই ভালো রেজোলিউশন পেয়েছি। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-08-26",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-059",
+      "name": "রেজাউল করিম (নমুনা)",
+      "location": "বরিশাল",
+      "rating": 5,
+      "comment": "মাত্র ২০% অগ্রিমে কাজ শুরু করতে পেরে নিশ্চিন্ত ছিলাম। ছোটখাটো একটি সংশোধন বলতেই খুব ধৈর্য নিয়ে ঠিক করে দিয়েছে। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-08-23",
+      "serviceId": "caller_tune",
+      "serviceName": "কলার টিউন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-060",
+      "name": "তৌহিদুল ইসলাম (নমুনা)",
+      "location": "যশোর",
+      "rating": 5,
+      "comment": "খরচ তুলনামূলক সাশ্রয়ী এবং সার্ভিস খুব গোছানো। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-08-20",
+      "serviceId": "poster",
+      "serviceName": "পোস্টার ডিজাইন ও লোকেশন ভিত্তিক প্রচারণা",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-061",
+      "name": "শারমিন জাহান (নমুনা)",
+      "location": "কুষ্টিয়া",
+      "rating": 4,
+      "comment": "নির্ধারিত সময়ের আগেই ডেলিভারি পেয়েছি। রিলস ও ফুল HD দুটি ফরম্যাটেই ভালো রেজোলিউশন পেয়েছি। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-08-22",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-062",
+      "name": "মো. মনিরুজ্জামান (নমুনা)",
+      "location": "পটুয়াখালী",
+      "rating": 5,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। মোবাইলে পাঠানোর পর এক ক্লিকেই ডাউনলোড ও ব্যবহার করা গেছে। ভালো সার্ভিস অব্যাহত থাকুক।",
+      "date": "2026-08-19",
+      "serviceId": "miking_duet",
+      "serviceName": "ডুয়েট মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-063",
+      "name": "কাজী নাসির (নমুনা)",
+      "location": "রংপুর",
+      "rating": 5,
+      "comment": "নির্ধারিত সময়ের আগেই ডেলিভারি পেয়েছি। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-08-16",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-064",
+      "name": "ইসমাইল হোসেন (নমুনা)",
+      "location": "ফরিদপুর",
+      "rating": 4,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। প্রথমবার অর্ডার করেও পুরো প্রক্রিয়াটি খুব সহজ মনে হয়েছে। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-08-13",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-065",
+      "name": "মেহেদী হাসান (নমুনা)",
+      "location": "ঝিনাইদহ",
+      "rating": 5,
+      "comment": "মাত্র ২০% অগ্রিমে কাজ শুরু করতে পেরে নিশ্চিন্ত ছিলাম। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-08-10",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-066",
+      "name": "মো. ইমরান হোসেন (নমুনা)",
+      "location": "ঢাকা",
+      "rating": 4,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-08-12",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-067",
+      "name": "আল-আমিন শেখ (নমুনা)",
+      "location": "কুমিল্লা",
+      "rating": 5,
+      "comment": "কাস্টম স্ক্রিপ্ট ও নাম-প্রতীক ঠিকমতো বসানো হয়েছে। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-08-09",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-068",
+      "name": "হাবিবুর রহমান (নমুনা)",
+      "location": "নোয়াখালী",
+      "rating": 4,
+      "comment": "খরচ তুলনামূলক সাশ্রয়ী এবং সার্ভিস খুব গোছানো। রিলস ও ফুল HD দুটি ফরম্যাটেই ভালো রেজোলিউশন পেয়েছি। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-08-06",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-069",
+      "name": "রোকসানা বেগম (নমুনা)",
+      "location": "নরসিংদী",
+      "rating": 5,
+      "comment": "ডিজাইনের কালার আর ফন্ট নির্বাচন দারুণ লেগেছে। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-08-03",
+      "serviceId": "caller_tune",
+      "serviceName": "কলার টিউন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-070",
+      "name": "আব্দুল্লাহ আল মামুন (নমুনা)",
+      "location": "রাজশাহী",
+      "rating": 3,
+      "comment": "মাত্র ২০% অগ্রিমে কাজ শুরু করতে পেরে নিশ্চিন্ত ছিলাম। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। প্রচারণার কাজের জন্য অন্যদেরও সাজেস্ট করবো।",
+      "date": "2026-07-31",
+      "serviceId": "poster",
+      "serviceName": "পোস্টার ডিজাইন ও লোকেশন ভিত্তিক প্রচারণা",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-071",
+      "name": "মো. বিল্লাল হোসেন (নমুনা)",
+      "location": "গাজীপুর",
+      "rating": 5,
+      "comment": "নির্ধারিত সময়ের আগেই ডেলিভারি পেয়েছি। অগ্রিম ও বাকি পেমেন্টের হিসাব খুব স্বচ্ছ ছিল। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-08-02",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-072",
+      "name": "সোহানুর রহমান (নমুনা)",
+      "location": "ফেনী",
+      "rating": 4,
+      "comment": "নির্ধারিত সময়ের আগেই ডেলিভারি পেয়েছি। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। ভালো সার্ভিস অব্যাহত থাকুক।",
+      "date": "2026-07-30",
+      "serviceId": "miking_duet",
+      "serviceName": "ডুয়েট মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-073",
+      "name": "খালিদ সাইফুল্লাহ (নমুনা)",
+      "location": "মাদারীপুর",
+      "rating": 5,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। ডুয়েট কণ্ঠের ব্যালেন্স ও ব্যাকগ্রাউন্ড মিউজিক খুব প্রফেশনাল ছিল। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-07-27",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-074",
+      "name": "মো. শফিকুল ইসলাম (নমুনা)",
+      "location": "খুলনা",
+      "rating": 5,
+      "comment": "মাত্র ২০% অগ্রিমে কাজ শুরু করতে পেরে নিশ্চিন্ত ছিলাম। ডুয়েট কণ্ঠের ব্যালেন্স ও ব্যাকগ্রাউন্ড মিউজিক খুব প্রফেশনাল ছিল। অফারের ৩০% ছাড় পেয়ে দারুণ উপকার হয়েছে।",
+      "date": "2026-07-24",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-075",
+      "name": "তারেক আজিজ (নমুনা)",
+      "location": "নারায়ণগঞ্জ",
+      "rating": 4,
+      "comment": "নির্ধারিত সময়ের আগেই ডেলিভারি পেয়েছি। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। ভালো সার্ভিস অব্যাহত থাকুক।",
+      "date": "2026-07-21",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-076",
+      "name": "মিজানুর রহমান (নমুনা)",
+      "location": "পাবনা",
+      "rating": 5,
+      "comment": "ডিজাইনের কালার আর ফন্ট নির্বাচন দারুণ লেগেছে। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-07-23",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-077",
+      "name": "রাবেয়া খাতুন (নমুনা)",
+      "location": "সাতক্ষীরা",
+      "rating": 5,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-07-20",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-078",
+      "name": "আবু বকর সিদ্দিক (নমুনা)",
+      "location": "সিলেট",
+      "rating": 4,
+      "comment": "কাস্টম স্ক্রিপ্ট ও নাম-প্রতীক ঠিকমতো বসানো হয়েছে। অন্য কোনো স্টুডিওর তুলনায় এখানকার কমিউনিকেশন দ্রুত। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-07-17",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-079",
+      "name": "মো. সজীব মিয়া (নমুনা)",
+      "location": "যশোর",
+      "rating": 5,
+      "comment": "কাজের মান সত্যিই প্রশংসনীয়। অন্য কোনো স্টুডিওর তুলনায় এখানকার কমিউনিকেশন দ্রুত। প্রচারণার কাজের জন্য অন্যদেরও সাজেস্ট করবো।",
+      "date": "2026-07-14",
+      "serviceId": "caller_tune",
+      "serviceName": "কলার টিউন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-080",
+      "name": "শামীম রেজা (নমুনা)",
+      "location": "দিনাজপুর",
+      "rating": 4,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। মোবাইলে পাঠানোর পর এক ক্লিকেই ডাউনলোড ও ব্যবহার করা গেছে। প্রচারণার কাজের জন্য অন্যদেরও সাজেস্ট করবো।",
+      "date": "2026-07-11",
+      "serviceId": "poster",
+      "serviceName": "পোস্টার ডিজাইন ও লোকেশন ভিত্তিক প্রচারণা",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-081",
+      "name": "মো. রফিকুল ইসলাম (নমুনা)",
+      "location": "জামালপুর",
+      "rating": 5,
+      "comment": "কাস্টম স্ক্রিপ্ট ও নাম-প্রতীক ঠিকমতো বসানো হয়েছে। মোবাইলে পাঠানোর পর এক ক্লিকেই ডাউনলোড ও ব্যবহার করা গেছে। ভালো সার্ভিস অব্যাহত থাকুক।",
+      "date": "2026-07-13",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-082",
+      "name": "আবদুল করিম (নমুনা)",
+      "location": "রংপুর",
+      "rating": 4,
+      "comment": "গানের কথা ও সুরের সমন্বয় বেশ ভালো হয়েছে। প্রথমবার অর্ডার করেও পুরো প্রক্রিয়াটি খুব সহজ মনে হয়েছে। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-07-10",
+      "serviceId": "miking_duet",
+      "serviceName": "ডুয়েট মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-083",
+      "name": "কামরুল হাসান (নমুনা)",
+      "location": "টাঙ্গাইল",
+      "rating": 5,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। ডুয়েট কণ্ঠের ব্যালেন্স ও ব্যাকগ্রাউন্ড মিউজিক খুব প্রফেশনাল ছিল। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-07-07",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-084",
+      "name": "মো. জাহিদুল আলম (নমুনা)",
+      "location": "কুষ্টিয়া",
+      "rating": 3,
+      "comment": "এলাকার প্রচারণায় আমাদের টিম সবাই এটি পছন্দ করেছে। অগ্রিম ও বাকি পেমেন্টের হিসাব খুব স্বচ্ছ ছিল। প্রচারণার কাজের জন্য অন্যদেরও সাজেস্ট করবো।",
+      "date": "2026-07-04",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-085",
+      "name": "ফারহানা আক্তার (নমুনা)",
+      "location": "ঢাকা",
+      "rating": 5,
+      "comment": "কাজের মান সত্যিই প্রশংসনীয়। অগ্রিম ও বাকি পেমেন্টের হিসাব খুব স্বচ্ছ ছিল। ভালো সার্ভিস অব্যাহত থাকুক।",
+      "date": "2026-07-01",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-086",
+      "name": "নাজমুল হক (নমুনা)",
+      "location": "ময়মনসিংহ",
+      "rating": 4,
+      "comment": "কাস্টম স্ক্রিপ্ট ও নাম-প্রতীক ঠিকমতো বসানো হয়েছে। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। প্রচারণার কাজের জন্য অন্যদেরও সাজেস্ট করবো।",
+      "date": "2026-07-03",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-087",
+      "name": "মো. সোহেল রানা (নমুনা)",
+      "location": "ফরিদপুর",
+      "rating": 5,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। ছোটখাটো একটি সংশোধন বলতেই খুব ধৈর্য নিয়ে ঠিক করে দিয়েছে। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-06-30",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-088",
+      "name": "সাইফুল ইসলাম (নমুনা)",
+      "location": "নরসিংদী",
+      "rating": 5,
+      "comment": "নির্ধারিত সময়ের আগেই ডেলিভারি পেয়েছি। অগ্রিম ও বাকি পেমেন্টের হিসাব খুব স্বচ্ছ ছিল। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-06-27",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-089",
+      "name": "তানভীর আহমেদ (নমুনা)",
+      "location": "চট্টগ্রাম",
+      "rating": 4,
+      "comment": "এলাকার প্রচারণায় আমাদের টিম সবাই এটি পছন্দ করেছে। ছোটখাটো একটি সংশোধন বলতেই খুব ধৈর্য নিয়ে ঠিক করে দিয়েছে। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-06-24",
+      "serviceId": "caller_tune",
+      "serviceName": "কলার টিউন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-090",
+      "name": "মাহমুদুল হাসান (নমুনা)",
+      "location": "কুমিল্লা",
+      "rating": 5,
+      "comment": "এলাকার প্রচারণায় আমাদের টিম সবাই এটি পছন্দ করেছে। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। ভালো সার্ভিস অব্যাহত থাকুক।",
+      "date": "2026-06-21",
+      "serviceId": "poster",
+      "serviceName": "পোস্টার ডিজাইন ও লোকেশন ভিত্তিক প্রচারণা",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-091",
+      "name": "মো. আশরাফুল (নমুনা)",
+      "location": "ফেনী",
+      "rating": 5,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-06-23",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-092",
+      "name": "সাদিয়া সুলতানা (নমুনা)",
+      "location": "ব্রাহ্মণবাড়িয়া",
+      "rating": 4,
+      "comment": "কাজের মান সত্যিই প্রশংসনীয়। মোবাইলে পাঠানোর পর এক ক্লিকেই ডাউনলোড ও ব্যবহার করা গেছে। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-06-20",
+      "serviceId": "miking_duet",
+      "serviceName": "ডুয়েট মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-093",
+      "name": "মাসুদ পারভেজ (নমুনা)",
+      "location": "রাজশাহী",
+      "rating": 5,
+      "comment": "কাজের মান সত্যিই প্রশংসনীয়। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। প্রচারণার কাজের জন্য অন্যদেরও সাজেস্ট করবো।",
+      "date": "2026-06-17",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-094",
+      "name": "শাহিন আলম (নমুনা)",
+      "location": "নারায়ণগঞ্জ",
+      "rating": 4,
+      "comment": "খরচ তুলনামূলক সাশ্রয়ী এবং সার্ভিস খুব গোছানো। প্রথমবার অর্ডার করেও পুরো প্রক্রিয়াটি খুব সহজ মনে হয়েছে। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-06-14",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-095",
+      "name": "মো. ইব্রাহিম খলিল (নমুনা)",
+      "location": "কক্সবাজার",
+      "rating": 5,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। ছোটখাটো একটি সংশোধন বলতেই খুব ধৈর্য নিয়ে ঠিক করে দিয়েছে। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-06-11",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-096",
+      "name": "জাকির হোসেন (নমুনা)",
+      "location": "মাদারীপুর",
+      "rating": 4,
+      "comment": "মাত্র ২০% অগ্রিমে কাজ শুরু করতে পেরে নিশ্চিন্ত ছিলাম। অন্য কোনো স্টুডিওর তুলনায় এখানকার কমিউনিকেশন দ্রুত। হালকা আরও ভ্যারিয়েশন থাকলে আরও ভালো হতো, তবুও দারুণ।",
+      "date": "2026-06-13",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-097",
+      "name": "নুরুল আমিন (নমুনা)",
+      "location": "সিলেট",
+      "rating": 5,
+      "comment": "এলাকার প্রচারণায় আমাদের টিম সবাই এটি পছন্দ করেছে। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। অফারের ৩০% ছাড় পেয়ে দারুণ উপকার হয়েছে।",
+      "date": "2026-06-10",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-098",
+      "name": "মো. আরিফুল ইসলাম (নমুনা)",
+      "location": "বগুড়া",
+      "rating": 3,
+      "comment": "মাত্র ২০% অগ্রিমে কাজ শুরু করতে পেরে নিশ্চিন্ত ছিলাম। রিলস ও ফুল HD দুটি ফরম্যাটেই ভালো রেজোলিউশন পেয়েছি। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-06-07",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-099",
+      "name": "রেজাউল করিম (নমুনা)",
+      "location": "পাবনা",
+      "rating": 5,
+      "comment": "কাজের মান সত্যিই প্রশংসনীয়। অন্য কোনো স্টুডিওর তুলনায় এখানকার কমিউনিকেশন দ্রুত। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-06-04",
+      "serviceId": "caller_tune",
+      "serviceName": "কলার টিউন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-100",
+      "name": "তৌহিদুল ইসলাম (নমুনা)",
+      "location": "জামালপুর",
+      "rating": 4,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। অন্য কোনো স্টুডিওর তুলনায় এখানকার কমিউনিকেশন দ্রুত। প্রচারণার কাজের জন্য অন্যদেরও সাজেস্ট করবো।",
+      "date": "2026-06-01",
+      "serviceId": "poster",
+      "serviceName": "পোস্টার ডিজাইন ও লোকেশন ভিত্তিক প্রচারণা",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-101",
+      "name": "শারমিন জাহান (নমুনা)",
+      "location": "বরিশাল",
+      "rating": 5,
+      "comment": "কাজের মান সত্যিই প্রশংসনীয়। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-06-03",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-102",
+      "name": "মো. মনিরুজ্জামান (নমুনা)",
+      "location": "যশোর",
+      "rating": 5,
+      "comment": "এলাকার প্রচারণায় আমাদের টিম সবাই এটি পছন্দ করেছে। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। প্রচারণার কাজের জন্য অন্যদেরও সাজেস্ট করবো।",
+      "date": "2026-05-31",
+      "serviceId": "miking_duet",
+      "serviceName": "ডুয়েট মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-103",
+      "name": "কাজী নাসির (নমুনা)",
+      "location": "কুষ্টিয়া",
+      "rating": 4,
+      "comment": "খরচ তুলনামূলক সাশ্রয়ী এবং সার্ভিস খুব গোছানো। অন্য কোনো স্টুডিওর তুলনায় এখানকার কমিউনিকেশন দ্রুত। অফারের ৩০% ছাড় পেয়ে দারুণ উপকার হয়েছে।",
+      "date": "2026-05-28",
+      "serviceId": "audio_song",
+      "serviceName": "অডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-104",
+      "name": "ইসমাইল হোসেন (নমুনা)",
+      "location": "পটুয়াখালী",
+      "rating": 5,
+      "comment": "নির্ধারিত সময়ের আগেই ডেলিভারি পেয়েছি। অন্য কোনো স্টুডিওর তুলনায় এখানকার কমিউনিকেশন দ্রুত। ধন্যবাদ পুরো টিমকে।",
+      "date": "2026-05-25",
+      "serviceId": "video_song",
+      "serviceName": "ভিডিও গান",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-105",
+      "name": "মেহেদী হাসান (নমুনা)",
+      "location": "রংপুর",
+      "rating": 5,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। ভালো সার্ভিস অব্যাহত থাকুক।",
+      "date": "2026-05-22",
+      "serviceId": "photo_ad",
+      "serviceName": "ছবি দিয়ে বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-106",
+      "name": "মো. ইমরান হোসেন (নমুনা)",
+      "location": "ফরিদপুর",
+      "rating": 4,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। পোস্টার প্রিন্ট করার পর লেখা ও ছবি একদম শার্প এসেছে। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-05-24",
+      "serviceId": "motion",
+      "serviceName": "মোশন গ্রাফিক্স বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-107",
+      "name": "আল-আমিন শেখ (নমুনা)",
+      "location": "ঝিনাইদহ",
+      "rating": 5,
+      "comment": "ভয়েস কোয়ালিটি একদম ক্রিস্টাল ক্লিয়ার ছিল। ফেসবুক ও ইউটিউবে শেয়ার করার পর ফাইল ফরম্যাটে কোনো সমস্যা হয়নি। ভালো সার্ভিস অব্যাহত থাকুক।",
+      "date": "2026-05-21",
+      "serviceId": "ai_video",
+      "serviceName": "AI ভিডিও বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-108",
+      "name": "হাবিবুর রহমান (নমুনা)",
+      "location": "ঢাকা",
+      "rating": 4,
+      "comment": "হোয়াটসঅ্যাপে যোগাযোগ করার পর খুব দ্রুত রেসপন্স পেয়েছি। অগ্রিম ও বাকি পেমেন্টের হিসাব খুব স্বচ্ছ ছিল। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-05-18",
+      "serviceId": "documentary",
+      "serviceName": "ডকুমেন্টারি ভিডিও",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-109",
+      "name": "রোকসানা বেগম (নমুনা)",
+      "location": "কুমিল্লা",
+      "rating": 5,
+      "comment": "কাজের মান সত্যিই প্রশংসনীয়। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-05-15",
+      "serviceId": "caller_tune",
+      "serviceName": "কলার টিউন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-110",
+      "name": "আব্দুল্লাহ আল মামুন (নমুনা)",
+      "location": "নোয়াখালী",
+      "rating": 4,
+      "comment": "গানের কথা ও সুরের সমন্বয় বেশ ভালো হয়েছে। অগ্রিম ও বাকি পেমেন্টের হিসাব খুব স্বচ্ছ ছিল। সামগ্রিকভাবে সন্তুষ্ট।",
+      "date": "2026-05-12",
+      "serviceId": "poster",
+      "serviceName": "পোস্টার ডিজাইন ও লোকেশন ভিত্তিক প্রচারণা",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-111",
+      "name": "মো. বিল্লাল হোসেন (নমুনা)",
+      "location": "নরসিংদী",
+      "rating": 5,
+      "comment": "এলাকার প্রচারণায় আমাদের টিম সবাই এটি পছন্দ করেছে। মাইকে বাজানোর পর সাউন্ড ফেটে যায়নি, স্পষ্ট শোনা গেছে। ভালো সার্ভিস অব্যাহত থাকুক।",
+      "date": "2026-05-14",
+      "serviceId": "miking_single",
+      "serviceName": "একক কণ্ঠের মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    },
+    {
+      "id": "rev-demo-112",
+      "name": "সোহানুর রহমান (নমুনা)",
+      "location": "রাজশাহী",
+      "rating": 3,
+      "comment": "ডিজাইনের কালার আর ফন্ট নির্বাচন দারুণ লেগেছে। রিলস ও ফুল HD দুটি ফরম্যাটেই ভালো রেজোলিউশন পেয়েছি। পরবর্তী প্রজেক্টেও কাজ করার ইচ্ছা আছে।",
+      "date": "2026-05-11",
+      "serviceId": "miking_duet",
+      "serviceName": "ডুয়েট মাইকিং বিজ্ঞাপন",
+      "isDemo": true,
+      "demoBadge": "নমুনা রিভিউ"
+    }
+  ]
+}
