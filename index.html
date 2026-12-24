@@ -30,8 +30,15 @@ input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #475569
 .pcts{display:flex;gap:8px}.pct{flex:1;padding:12px;border-radius:10px;background:#13224d;color:#fff;border:2px solid #334155;font-weight:700;cursor:pointer;font-family:inherit}
 .pct.on{background:#22c55e;color:#052e16}
 .pay{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0}
-.pay div{background:#fff;color:#111;border-radius:14px;padding:14px;text-align:center}
-.badge{font-weight:800;font-size:20px}.bk{color:#e2136e}.ng{color:#ee4023}.rk{color:#8c3494}
+.pay>div{color:#fff;border-radius:16px;padding:16px;text-align:center;border:3px solid rgba(255,255,255,.35);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.pay .pay-bk{background:linear-gradient(135deg,#E2136E,#b80e56)}
+.pay .pay-ng{background:linear-gradient(135deg,#F6921E,#EE4023)}
+.pay .pay-rk{background:linear-gradient(135deg,#8C3494,#66226d)}
+.badge{font-weight:900;font-size:22px;background:#fff;border-radius:999px;padding:6px 18px;display:inline-block;letter-spacing:.5px}
+.bk{color:#E2136E}.ng{color:#EE4023}.rk{color:#8C3494}
+.pay .num{color:#fff;font-weight:900}
+.pay .btn.ghost{background:#fff;border-color:#fff;font-weight:800}
+.pay .pay-bk .btn.ghost{color:#E2136E}.pay .pay-ng .btn.ghost{color:#EE4023}.pay .pay-rk .btn.ghost{color:#8C3494}
 .num{font-size:21px;font-weight:800;letter-spacing:.5px}
 .sum{background:#052e16;border:1px solid #22c55e;border-radius:12px;padding:12px;margin:12px 0}
 .sticky{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px;background:rgba(7,18,46,.95);z-index:50}
@@ -101,9 +108,9 @@ progress{width:100%;height:10px}
 </div>
 <div class="sum" id="calcBox"></div>
 <div class="pay">
-<div><div class="badge bk">bKash</div><div class="num">01965-732537</div><button type="button" class="btn ghost" onclick="copyNum(this)">নম্বর কপি করুন</button></div>
-<div><div class="badge ng">Nagad</div><div class="num">01965-732537</div><button type="button" class="btn ghost" onclick="copyNum(this)">নম্বর কপি করুন</button></div>
-<div><div class="badge rk">Rocket</div><div class="num">01965-732537</div><button type="button" class="btn ghost" onclick="copyNum(this)">নম্বর কপি করুন</button></div>
+<div class="pay-bk"><div class="badge bk">bKash</div><div class="num">01965-732537</div><button type="button" class="btn ghost" onclick="copyNum(this)">নম্বর কপি করুন</button></div>
+<div class="pay-ng"><div class="badge ng">Nagad</div><div class="num">01965-732537</div><button type="button" class="btn ghost" onclick="copyNum(this)">নম্বর কপি করুন</button></div>
+<div class="pay-rk"><div class="badge rk">Rocket</div><div class="num">01965-732537</div><button type="button" class="btn ghost" onclick="copyNum(this)">নম্বর কপি করুন</button></div>
 </div>
 <p>খরচসহ টাকা পাঠিয়ে ট্রানজেকশন আইডি দিন, অর্ডার কনফার্ম হবে।</p>
 <label>ট্রানজেকশন আইডি</label><input id="trx" placeholder="যেমন: 9HX7K2LMNP">
