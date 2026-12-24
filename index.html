@@ -179,7 +179,7 @@ textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #475569;bac
 <label>আপনার নাম</label><input id="revName" required placeholder="নাম লিখুন">
 <label>রিভিউ / মন্তব্য</label><textarea id="revText" required rows="3" placeholder="আমাদের কাজ সম্পর্কে আপনার মতামত লিখুন"></textarea>
 <button class="btn wa" style="width:100%;margin-top:14px" type="submit">✅ রিভিউ সাবমিট করুন</button>
-<div class="sum" id="revThanks" style="display:none">ধন্যবাদ! আপনার রিভিউ পাঠানো হচ্ছে WhatsApp-এ।</div>
+<div class="sum" id="revThanks" style="display:none">ধন্যবাদ! আপনার রিভিউ ওয়েবসাইটে দেখানো হচ্ছে।</div>
 </form>
 <footer>প্রচার প্রচারণা রেকর্ডিং স্টুডিও<br>WhatsApp / কল: 01965-732537</footer>
 <div class="sticky">
@@ -280,7 +280,7 @@ function copyNum(btn){navigator.clipboard&&navigator.clipboard.writeText('019657
 function submitOrder(e){e.preventDefault();
  const k=document.getElementById('service').value,s=SERVICES[k],off=offer(k),now=s.reg?Math.round(off*pct/100):0;
  const msg=`আসসালামু আলাইকুম, আমি অর্ডার করতে চাই।\nনাম: ${document.getElementById('name').value}\nমোবাইল: ${document.getElementById('mobile').value}\nসার্ভিস: ${s.name}${selectedDemo?'\nপছন্দের ডেমো: '+selectedDemo.title:''}${s.reg?`\nরেগুলার দাম: ৳${s.reg}\nঅফার দাম: ৳${off}\nপাঠিয়েছি (${pct}%): ৳${now}\nবাকি: ৳${off-now}`:''}\nট্রানজেকশন আইডি: ${document.getElementById('trx').value||'পরে দিচ্ছি'}`;
- window.open('https://wa.me/8801965732537?text='+encodeURIComponent(msg),'_blank');return false;}
+ document.getElementById('reviewForm').reset();setStars(5);window.scrollTo({top:0,behavior:'smooth'});return false;}
 /* shorts viewer */
 let observer=null;
 function shortHtml(d){
@@ -362,11 +362,11 @@ function closeViewer(){if(observer)observer.disconnect();document.querySelectorA
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeViewer();});
 function escHtml(x){return x.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function renderReviews(){let r=[];try{r=JSON.parse(localStorage.getItem('studioReviews')||'[]')}catch(e){}const t=document.getElementById('revTrack');if(!t)return;if(r.length){t.innerHTML=r.map(x=>'⭐ '+'★'.repeat(x.stars)+' '+escHtml(x.name)+': '+escHtml(x.text)).join(' &nbsp;&nbsp;•&nbsp;&nbsp; ');}else{t.textContent='⭐ আপনার রিভিউ দিন — নিচে রিভিউ ফর্মে আপনার মতামত জানান';}}
+function renderReviews(){let r=[];try{r=JSON.parse(localStorage.getItem('studioReviews')||'[]')}catch(e){}const t=document.getElementById('revTrack');if(!t)return;if(r.length){t.innerHTML=r.map(x=>'⭐ '+'★'.repeat(x.stars)+' '+escHtml(x.name)+': '+escHtml(x.text)).join(' &nbsp;&nbsp;•&nbsp;&nbsp; ');}else{t.textContent='⭐ আপনার রিভিউ দিন — নিচে রিভিউ ফর্মে আপনার মতামত জানান';}t.style.animation='none';void t.offsetWidth;const dur=Math.max(12,Math.min(90,t.textContent.length/4));t.style.animation='revscroll '+dur+'s linear infinite';}
 let revStars=5;
 function setStars(n){revStars=n;document.querySelectorAll('#stars button').forEach((b,i)=>b.classList.toggle('on',i<n));}
 setStars(5);renderReviews();
-function submitReview(e){e.preventDefault();const name=document.getElementById('revName').value.trim(),txt=document.getElementById('revText').value.trim();if(!name||!txt)return false;const msg='⭐ কাস্টমার রিভিউ\nনাম: '+name+'\nরেটিং: '+'★'.repeat(revStars)+' ('+revStars+'/5)\nমন্তব্য: '+txt;try{const r=JSON.parse(localStorage.getItem('studioReviews')||'[]');r.unshift({name:name,stars:revStars,text:txt});localStorage.setItem('studioReviews',JSON.stringify(r.slice(0,20)));}catch(e){}renderReviews();document.getElementById('revThanks').style.display='block';window.open('https://wa.me/8801965732537?text='+encodeURIComponent(msg),'_blank');return false;}
+function submitReview(e){e.preventDefault();const name=document.getElementById('revName').value.trim(),txt=document.getElementById('revText').value.trim();if(!name||!txt)return false;try{const r=JSON.parse(localStorage.getItem('studioReviews')||'[]');r.unshift({name:name,stars:revStars,text:txt});localStorage.setItem('studioReviews',JSON.stringify(r.slice(0,20)));}catch(e){}renderReviews();document.getElementById('revThanks').style.display='block';document.getElementById('reviewForm').reset();setStars(5);window.scrollTo({top:0,behavior:'smooth'});return false;}
 renderCats();renderGrid();renderSvcs();calc();
 if(location.hash.startsWith('#demo=')){const id=location.hash.slice(6),d=DEMOS.find(x=>x.id===id);if(d)openViewer(d.cat,id);}
 </script></body></html>
