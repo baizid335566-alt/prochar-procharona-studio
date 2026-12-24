@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>স্টুডিও ডেমো ডেটা প্রিভিউ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#061126;--panel:#0d1c37;--gold:#f5c45c;--muted:#b8c4d9}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#061126,#101d36);color:#f7f4ec;font-family:'Hind Siliguri',sans-serif}
+main{max-width:1100px;margin:auto;padding:24px 16px 60px}h1{color:var(--gold);margin:0 0 6px}.sub{color:var(--muted);margin:0 0 22px}
+.notice{border:1px solid #c9953d;background:#382b13;color:#ffe6a6;border-radius:12px;padding:12px;margin:16px 0}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.btn{border:1px solid #b88936;background:#172847;color:#ffe6a6;border-radius:10px;padding:10px 14px;font:600 15px inherit;text-decoration:none;cursor:pointer}
+.video-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.video{background:var(--panel);border:1px solid #273957;border-radius:16px;padding:16px;display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}.video h3{margin:0 0 6px;font-size:17px}.meta{color:var(--muted);font-size:13px}.reviews{margin-top:36px}.reviews h2{color:var(--gold)}#studio-demo-reviews{background:transparent}
+footer{margin-top:30px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body><main>
+<h1>প্রচার প্রচারণা রেকর্ডিং স্টুডিও</h1>
+<p class="sub">TikTok-style interaction ও customer review dataset — preview</p>
+<div class="notice">⚠️ এখানে প্রদর্শিত সব Likes, Comments, Shares এবং রিভিউ নমুনা ডেটা; এগুলো বাস্তব গ্রাহক বা প্রকৃত engagement নয়।</div>
+<div class="toolbar">
+<button class="btn" id="download-json">JSON ডেটা ডাউনলোড</button>
+<a class="btn" href="./studio-review-data.json" download>JSON ফাইল খুলুন</a>
+</div>
+<h2>ভিডিও ডেমো ইন্টারঅ্যাকশন</h2>
+<div class="video-list" id="video-list">ডেটা লোড হচ্ছে…</div>
+<section class="reviews"><h2>নমুনা কাস্টমার রিভিউ</h2><div id="studio-demo-reviews"></div></section>
+<footer>এই পেজটি শুধু ডেমো ডেটা পরীক্ষা করার জন্য। মূল ওয়েবসাইটের ফাইল এতে পরিবর্তন হয় না।</footer>
+</main>
+<script src="./studio-review-data.js"></script>
+<script>
+(async function(){
+ const list=document.getElementById('video-list');
+ try{
+  const data=await StudioDemoData.load('./studio-review-data.json');
+  list.innerHTML='';
+  data.videos.forEach(function(v){
+   const card=document.createElement('article');card.className='video';
+   const info=document.createElement('div');
+   const title=document.createElement('h3');title.textContent=v.title;
+   const meta=document.createElement('div');meta.className='meta';
+   meta.textContent=v.categoryLabel+' • নমুনা ডেটা';
+   info.append(title,meta);
+   const rail=document.createElement('div');rail.id='rail-'+v.id;
+   card.append(info,rail);list.append(card);
+   StudioDemoData.renderVideoActionRail(rail,v.id);
+  });
+  StudioDemoData.renderDemoReviews('#studio-demo-reviews',{pageSize:12});
+  document.getElementById('download-json').addEventListener('click',function(){StudioDemoData.downloadJson();});
+ }catch(e){list.textContent='ডেটা লোড করা যায়নি। JSON ও JS ফাইল একই ফোল্ডারে আছে কি না দেখুন।';console.error(e);}
+})();
+</script>
+</body></html>
