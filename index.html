@@ -41,7 +41,7 @@ input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #475569
 .pay .pay-bk .btn.ghost{color:#E2136E}.pay .pay-ng .btn.ghost{color:#EE4023}.pay .pay-rk .btn.ghost{color:#8C3494}
 .num{font-size:21px;font-weight:800;letter-spacing:.5px}
 .sum{background:#052e16;border:1px solid #22c55e;border-radius:12px;padding:12px;margin:12px 0}
-.sticky{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px;background:rgba(7,18,46,.95);z-index:50}
+.sticky{position:fixed;left:0;right:0;bottom:0;display:flex;gap:8px;padding:10px;background:rgba(7,18,46,.97);z-index:120}
 .sticky a{flex:1;text-align:center;padding:14px;border-radius:12px;font-weight:800}
 details{background:#0e1c42;border-radius:12px;padding:14px;margin:8px 0}
 footer{text-align:center;color:#94a3b8;padding:28px 16px}
@@ -52,7 +52,7 @@ footer{text-align:center;color:#94a3b8;padding:28px 16px}
 /* shorts viewer */
 #viewer{position:fixed;inset:0;background:#000;z-index:100;display:none}
 #viewer.open{display:block}
-#feed{height:100%;overflow-y:auto;scroll-snap-type:y mandatory}
+#feed{height:calc(100dvh - 76px);overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none}#feed::-webkit-scrollbar{display:none}
 .short{height:100%;scroll-snap-align:start;position:relative;display:flex;align-items:center;justify-content:center;background:#000}
 .short video,.short img.full{width:100%;height:100%;object-fit:contain}
 .short .info{position:absolute;left:12px;right:86px;bottom:22px;text-shadow:0 2px 8px #000}
@@ -249,11 +249,8 @@ function shortHtml(d){
  return `<section class="short" data-demo="${d.id}"><div class="spin" id="spin-${d.id}">⏳ লোড হচ্ছে…</div>${media}
  <div class="info"><b>${d.title}</b><br>${SERVICES[d.svc].name}<br>${priceHtml(d.svc)} <small>(ডেমো প্রিভিউ)</small></div>
  <div class="side">
- <button class="wa" onclick="orderDemo('${d.id}')">অর্ডার করুন</button>
  <button id="like-${d.id}" style="background:#fff;color:#dc2626" onclick="toggleLike('${d.id}',this)"></button>
  <button style="background:#1e293b;color:#fff" onclick="shareDemo('${d.id}')">↗ শেয়ার</button>
- <a class="wa" style="background:#22c55e;color:#052e16" target="_blank" rel="noopener" href="https://wa.me/8801965732537?text=${encodeURIComponent('আসসালামু আলাইকুম, '+d.title+' ডেমোটা পছন্দ হয়েছে, অর্ডার করতে চাই।')}">WhatsApp</a>
- <a class="call" href="tel:+8801965732537">কল করুন</a>
  </div></section>`;
 }
 function likedSet(){try{return JSON.parse(localStorage.getItem('likedDemos')||'[]')}catch(e){return[]}}
@@ -306,16 +303,15 @@ function openViewer(cat,startId){
  showCurrent();
 }
 function showCurrent(){
- const feed=document.getElementById('feed'),d=viewList[viewIdx];
- feed.innerHTML=shortHtml(d)+`<div style="position:absolute;bottom:96px;left:0;right:0;display:flex;justify-content:space-between;padding:0 14px;z-index:6">
- <button class="btn ghost" onclick="stepDemo(-1)">◀ আগের</button><button class="btn ghost" onclick="stepDemo(1)">পরের ▶</button></div>`;
- feed.style.position='relative';
- const lb=document.getElementById('like-'+d.id);if(lb)lb.textContent=likeLabel(d.id);
- activate(feed.querySelector('.short'));
+ const feed=document.getElementById('feed');
+ feed.innerHTML=viewList.map(shortHtml).join('');
+ viewList.forEach(d=>{const lb=document.getElementById('like-'+d.id);if(lb)lb.textContent=likeLabel(d.id);});
+ if(observer)observer.disconnect();
+ observer=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>0.6)activate(e.target);else if(!e.isIntersecting)deactivate(e.target);});},{root:feed,threshold:[0,0.6]});
+ feed.querySelectorAll('.short').forEach(sec=>observer.observe(sec));
+ const target=feed.children[viewIdx];if(target)target.scrollIntoView({behavior:'instant',block:'start'});
 }
-function stepDemo(n){document.querySelectorAll('#feed video,#feed audio').forEach(m=>m.pause());
- viewIdx=(viewIdx+n+viewList.length)%viewList.length;showCurrent();}
-function closeViewer(){document.querySelectorAll('#feed video,#feed audio').forEach(m=>m.pause());
+function closeViewer(){if(observer)observer.disconnect();document.querySelectorAll('#feed video,#feed audio').forEach(m=>m.pause());
  document.getElementById('viewer').classList.remove('open');document.body.style.overflow='';renderGrid();
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeViewer();});
