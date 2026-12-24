@@ -45,6 +45,10 @@ input,select{width:100%;padding:12px;border-radius:10px;border:1px solid #475569
 .sticky a{flex:1;text-align:center;padding:14px;border-radius:12px;font-weight:800}
 details{background:#0e1c42;border-radius:12px;padding:14px;margin:8px 0}
 footer{text-align:center;color:#94a3b8;padding:28px 16px}
+.overlay{position:fixed;inset:0;background:#07122e;z-index:90;display:none;overflow-y:auto;padding:18px}
+.overlay.open{display:block}
+.xbtn{position:sticky;top:0;float:right;background:#dc2626;color:#fff;border:0;width:48px;height:48px;border-radius:50%;font-size:22px;font-weight:900;cursor:pointer;z-index:5}
+.bigbtn{display:block;width:min(92vw,760px);margin:14px auto;padding:22px;border-radius:18px;font-size:clamp(19px,5vw,27px);font-weight:900;border:3px solid #fbbf24;cursor:pointer;font-family:inherit}
 /* shorts viewer */
 #viewer{position:fixed;inset:0;background:#000;z-index:100;display:none}
 #viewer.open{display:block}
@@ -83,26 +87,21 @@ progress{width:100%;height:10px}
 <div style="max-width:760px;margin:16px auto;background:linear-gradient(135deg,#dc2626,#f59e0b);border:3px solid #fbbf24;border-radius:20px;padding:20px;box-shadow:0 0 34px rgba(245,158,11,.55)">
 <div style="font-size:clamp(22px,5vw,34px);font-weight:900">🔥 সবগুলো প্যাকেজ একসাথে নিলে মাত্র ৫,০০০ টাকা!</div>
 <p style="font-weight:700;margin:8px 0">অডিও গান + ভিডিও গান + মাইকিং + ফেসবুক বিজ্ঞাপন + গ্রাফিক্স + পোস্টার + AI ভিডিও + কলার টিউন + ফেসবুকে ৫,০০০ মানুষের কাছে পৌঁছানো + বাল্ক SMS</p>
-<button class="btn" style="background:#fff;color:#991b1b" onclick="togglePkg()">📦 প্যাকেজে কি কি থাকবে দেখুন</button>
+<button class="btn" style="background:#fff;color:#991b1b" onclick="openOverlay('pkgOverlay')">📦 প্যাকেজে কি কি থাকবে দেখুন</button>
 <button class="btn wa" onclick="pickService('package')">✅ এই প্যাকেজ অর্ডার করুন</button>
-<div id="pkgList" style="display:none;text-align:left;background:rgba(0,0,0,.35);border-radius:14px;padding:16px;margin-top:14px;font-size:17px;line-height:1.9">
-<b>সবগুলো প্যাকেজে যা যা থাকবে:</b><br>
-✅ অডিও গান<br>✅ ভিডিও গান<br>✅ মাইকিং বিজ্ঞাপন<br>✅ ফেসবুক বিজ্ঞাপন<br>✅ গ্রাফিক্স বিজ্ঞাপন<br>✅ পোস্টার ডিজাইন<br>✅ AI ভিডিও বিজ্ঞাপন<br>✅ কলার টিউন<br>✅ ফেসবুকে ৫,০০০ মানুষের কাছে পৌঁছানো<br>✅ বাল্ক SMS<br>
-<b style="font-size:21px">সব মিলিয়ে মাত্র ৫,০০০ টাকা</b>
-</div></div>
-<div style="max-width:760px;margin:14px auto;background:#052e16;border:2px solid #22c55e;border-radius:18px;padding:18px">
-<div style="font-size:clamp(19px,4.5vw,27px);font-weight:900;color:#4ade80">📍 আমরা প্রার্থীর এলাকার সর্বস্তরের জনগণের কাছে তাদের প্রচারণা পৌঁছে দেই</div>
-<p style="margin:8px 0">লোকেশন ভিত্তিক প্রচারণা — কল, মেসেজ ও ফেসবুক ভিডিওর মাধ্যমে আপনার এলাকার মানুষের কাছে সরাসরি পৌঁছানো হয়। <b>খরচ আলোচনা সাপেক্ষে।</b></p>
-<button class="btn wa" onclick="pickService('location')">📍 লোকেশন প্রচারণা অর্ডার করুন</button></div>
+</div>
+<button class="bigbtn" style="background:#052e16;color:#4ade80;border-color:#22c55e" onclick="openOverlay('areaOverlay')">📍 এরিয়া ভিত্তিক প্রচারণা<br><small style="font-size:16px;color:#fff">প্রার্থীর এলাকার সর্বস্তরের জনগণের কাছে প্রচারণা পৌঁছে দেই</small></button>
+<button class="bigbtn" style="background:linear-gradient(135deg,#1d3a8a,#7c2d12);color:#fff" onclick="openOverlay('demoOverlay')">🎬 ডেমো দেখুন<br><small style="font-size:16px">সব সার্ভিসের ডেমো — মোট ৬৩টা</small></button>
 <br>
 <button class="btn wa" onclick="openViewer('all')">▶ ডেমো দেখুন (Shorts স্টাইল)</button>
 <a class="btn call" href="tel:+8801965732537">📞 কল করুন</a>
 <a class="btn ghost" href="https://wa.me/8801965732537?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" target="_blank" rel="noopener">WhatsApp</a>
 </header>
 <div class="wrap">
-<h2>🎬 ডেমো দেখুন (মোট ৬৩টা)</h2><p style="color:#cbd5e1">ক্যাটাগরিতে ক্লিক করলেই শুধু সেই ডেমোগুলো আসবে, ভিডিও চলবে ডেমোতে ক্লিক করলে — HD কোয়ালিটি।</p>
+<div class="overlay" id="demoOverlay"><button class="xbtn" onclick="closeOverlay('demoOverlay')">✕</button>
+<h2>🎬 ডেমো দেখুন (মোট ৬৩টা)</h2><p style="color:#cbd5e1">সার্ভিসে ক্লিক করলেই শুধু সেই সার্ভিসের ডেমো আসবে, ভিডিও চলবে ডেমোতে ক্লিক করলে — HD কোয়ালিটি।</p>
 <div class="cats" id="cats"></div>
-<div class="grid" id="grid"></div>
+<div class="grid" id="grid"></div></div>
 
 
 <h2>💰 সার্ভিস ও অফার দাম</h2>
@@ -147,6 +146,27 @@ progress{width:100%;height:10px}
 <a class="wa" href="https://wa.me/8801965732537" target="_blank" rel="noopener">WhatsApp করুন</a>
 </div>
 
+
+<div class="overlay" id="pkgOverlay"><button class="xbtn" onclick="closeOverlay('pkgOverlay')">✕</button>
+<h2 style="color:#fbbf24">🔥 সকল সার্ভিস এক প্যাকেজে মাত্র ৫,০০০ টাকা</h2>
+<div style="font-size:19px;line-height:2;background:#0e1c42;border:2px solid #f59e0b;border-radius:18px;padding:20px">
+<b>সবগুলো প্যাকেজে যা যা থাকবে:</b><br>
+✅ অডিও গান<br>✅ ভিডিও গান<br>✅ মাইকিং বিজ্ঞাপন<br>✅ ফেসবুক বিজ্ঞাপন<br>✅ গ্রাফিক্স বিজ্ঞাপন<br>✅ পোস্টার ডিজাইন<br>✅ AI ভিডিও বিজ্ঞাপন<br>✅ কলার টিউন<br>✅ ফেসবুকে ৫,০০০ মানুষের কাছে পৌঁছানো<br>✅ বাল্ক SMS<br>
+<b style="font-size:21px">সব মিলিয়ে মাত্র ৫,০০০ টাকা</b>
+</div>
+<button class="bigbtn wa" onclick="closeOverlay('pkgOverlay');pickService('package')">✅ এই প্যাকেজ অর্ডার করুন — ৫,০০০ টাকা</button></div>
+<div class="overlay" id="areaOverlay"><button class="xbtn" onclick="closeOverlay('areaOverlay')">✕</button>
+<h2 style="color:#4ade80">📍 এরিয়া ভিত্তিক প্রচারণা</h2>
+<div style="font-size:19px;line-height:2;background:#052e16;border:2px solid #22c55e;border-radius:18px;padding:20px">
+আমরা প্রার্থীর এলাকার <b>সর্বস্তরের জনগণের কাছে</b> তাদের প্রচারণা পৌঁছে দেই।<br>
+✅ ফেসবুকে এলাকার মানুষের কাছে ভিডিও পৌঁছানো (রিচ)<br>
+✅ এলাকার মানুষের মোবাইলে মেসেজ পাঠানো<br>
+✅ এলাকার মানুষের মোবাইলে কল করে প্রচারণা শোনানো<br>
+✅ বাল্ক SMS পাঠানো<br>
+✅ ওয়ার্ড / ইউনিয়ন অনুযায়ী টার্গেট করে প্রচারণা<br>
+<b>খরচ আলোচনা সাপেক্ষে</b> — এলাকা ও মানুষের সংখ্যা অনুযায়ী দাম ঠিক হবে।
+</div>
+<button class="bigbtn wa" onclick="closeOverlay('areaOverlay');pickService('location')">✅ এরিয়া ভিত্তিক প্রচারণা অর্ডার করুন</button></div>
 <div id="viewer"><button id="closeV" onclick="closeViewer()">✕</button><div id="vtitle"></div><div id="feed"></div></div>
 
 <script>
@@ -182,7 +202,7 @@ function loadMedia(id){return new Promise(res=>{if(mediaCache[id])return res(med
 function priceHtml(svc){const s=SERVICES[svc];return s.flat?`<span class="price">মাত্র ৳${bn(s.reg)}</span>`:(s.reg?`<span class="price"><s>৳${bn(s.reg)}</s> ৳${bn(offer(svc))}</span>`:'<span class="price">আলোচনা সাপেক্ষে</span>');}
 function renderCats(){document.getElementById('cats').innerHTML=CATS.map(([k,ic,v])=>`<button class="cat ${k===curCat?'on':''}" onclick="setCat('${k}')"><span style="display:block;font-size:38px;line-height:1.1">${ic}</span>${v}</button>`).join('');}
 const thumbsLoaded={};
-function setCat(k){if(k==='package'){document.getElementById('pkgList').style.display='block';window.scrollTo({top:0,behavior:'smooth'});return;}curCat=k;renderCats();renderGrid();
+function setCat(k){if(k==='package'){openOverlay('pkgOverlay');return;}curCat=k;renderCats();renderGrid();
  if(k&&k!=='all'&&k!=='asong'&&k!=='miking'&&!thumbsLoaded[k]){thumbsLoaded[k]=1;const t=document.createElement('script');t.src='demos/thumbs-'+k+'.js';document.head.appendChild(t);}
  if(k==='all'){['motion','vsong','photo','ai','doc','poster'].forEach(c=>{if(!thumbsLoaded[c]){thumbsLoaded[c]=1;const t=document.createElement('script');t.src='demos/thumbs-'+c+'.js';document.head.appendChild(t);}});}}
 function renderGrid(){
@@ -200,7 +220,8 @@ function renderSvcs(){document.getElementById('svcs').innerHTML=Object.entries(S
  const sel=document.getElementById('service');
  sel.innerHTML=Object.entries(SERVICES).map(([k,s])=>`<option value="${k}">${s.name}${s.reg?' — অফারে ৳'+bn(offer(k)):' — আলোচনা সাপেক্ষে'}</option>`).join('');
 }
-function togglePkg(){const e=document.getElementById('pkgList');e.style.display=e.style.display==='none'?'block':'none';}
+function openOverlay(id){document.getElementById(id).classList.add('open');document.body.style.overflow='hidden';}
+function closeOverlay(id){document.getElementById(id).classList.remove('open');document.body.style.overflow='';}
 function pickService(k){document.getElementById('service').value=k;calc();document.getElementById('order').scrollIntoView({behavior:'smooth'});}
 function selectDemo(d){selectedDemo=d;document.getElementById('service').value=d.svc;
  document.getElementById('selDemo').innerHTML=`✅ আপনার পছন্দের ডেমো: <b>${d.title}</b> — ${SERVICES[d.svc].name}`;calc();renderGrid();}
@@ -245,7 +266,7 @@ async function shareDemo(id){const d=DEMOS.find(x=>x.id===id);
  if(navigator.share){try{await navigator.share({title:text,text,url});return;}catch(e){}}
  if(navigator.clipboard){await navigator.clipboard.writeText(url);alert('লিংক কপি হয়েছে ✅');}
  else window.open('https://wa.me/?text='+encodeURIComponent(text+' '+url),'_blank');}
-function orderDemo(id){const d=DEMOS.find(x=>x.id===id);selectDemo(d);closeViewer();document.getElementById('order').scrollIntoView({behavior:'smooth'});}
+function orderDemo(id){const d=DEMOS.find(x=>x.id===id);selectDemo(d);closeViewer();closeOverlay('demoOverlay');document.getElementById('order').scrollIntoView({behavior:'smooth'});}
 async function activate(sec){
  const d=DEMOS.find(x=>x.id===sec.dataset.demo);selectDemoSilent(d);
  const v=sec.querySelector('video[data-id]'),a=sec.querySelector('audio'),img=sec.querySelector('img.full'),sp=document.getElementById('spin-'+d.id);
