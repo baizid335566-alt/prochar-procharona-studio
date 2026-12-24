@@ -3,9 +3,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>প্রচার প্রচারণা রেকর্ডিং স্টুডিও</title>
 <meta name="description" content="নির্বাচনী প্রচারণার গান, মাইকিং, ভিডিও, মোশন গ্রাফিক্স, পোস্টার ও কলার টিউন। ৩০% ডিসকাউন্ট অফার।">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
+
 <style>
-*{box-sizing:border-box;margin:0}body{font-family:'Hind Siliguri',sans-serif;background:#07122e;color:#fff;padding-bottom:76px}
+*{box-sizing:border-box;margin:0}body{font-family:system-ui,'Noto Sans Bengali',sans-serif;background:#07122e;color:#fff;padding-bottom:76px}
 a{color:inherit;text-decoration:none}.wrap{max-width:1100px;margin:auto;padding:16px}
 header{text-align:center;padding:34px 16px 10px;background:radial-gradient(600px 300px at 50% 0,#1d3a8a,#07122e)}
 .logo{width:74px;height:74px;margin:auto;border-radius:50%;background:linear-gradient(135deg,#f59e0b,#dc2626);display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:700;border:3px solid #fbbf24}
@@ -13,8 +13,8 @@ h1{font-size:clamp(28px,6vw,46px);line-height:1.2;margin:12px 0 6px}.gold{color:
 .tag{color:#cbd5e1;font-size:17px}.offer{display:inline-block;background:#dc2626;padding:6px 16px;border-radius:99px;font-weight:700;margin:14px 0}
 .btn{display:inline-block;padding:13px 22px;border-radius:12px;font-weight:700;margin:4px;border:0;cursor:pointer;font-family:inherit;font-size:16px}
 .wa{background:#22c55e;color:#052e16}.call{background:#f59e0b;color:#451a03}.ghost{background:#1e293b;color:#fff;border:1px solid #475569}
-h2{font-size:26px;margin:30px 0 12px}.cats{display:flex;gap:8px;overflow-x:auto;padding:6px 2px}
-.cat{flex:0 0 auto;background:#13224d;border:2px solid #334155;color:#fff;padding:12px 18px;border-radius:14px;font-weight:700;cursor:pointer;font-family:inherit;font-size:16px}
+h2{font-size:26px;margin:30px 0 12px}.cats{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:6px 2px}
+.cat{background:linear-gradient(160deg,#1d3a8a,#0e1c42);border:2px solid #f59e0b;color:#fff;padding:18px 8px;min-height:132px;border-radius:16px;font-weight:800;cursor:pointer;font-family:inherit;font-size:18px;line-height:1.35}
 .cat.on{background:#f59e0b;color:#451a03;border-color:#fbbf24}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:12px}
 .card{background:#0e1c42;border:1px solid #26376b;border-radius:16px;overflow:hidden;cursor:pointer}
@@ -76,19 +76,34 @@ progress{width:100%;height:10px}
 .logostrip{width:min(92vw,420px);aspect-ratio:16/9;object-fit:cover;border-radius:16px;border:1px solid #26376b;display:block;margin:0 auto 14px}
 </style></head><body>
 <header>
-<video id="heroLogo" class="herologo" autoplay muted loop playsinline  aria-label="প্রচার প্রচারণা রেকর্ডিং স্টুডিও লোগো"></video>
+<div class="logo">প্র</div>
 <h1>প্রচার প্রচারণা<br><span class="gold">রেকর্ডিং স্টুডিও</span></h1>
 <p class="tag">নির্বাচনী প্রচারণার গান, মাইকিং, ভিডিও ও পোস্টার — সব এক জায়গায়</p>
-<div class="offer">🎉 সব সার্ভিসে ৩০% ডিসকাউন্ট অফার</div><br>
+<div class="offer">🎉 সব সার্ভিসে ৩০% ডিসকাউন্ট অফার</div>
+<div style="max-width:760px;margin:16px auto;background:linear-gradient(135deg,#dc2626,#f59e0b);border:3px solid #fbbf24;border-radius:20px;padding:20px;box-shadow:0 0 34px rgba(245,158,11,.55)">
+<div style="font-size:clamp(22px,5vw,34px);font-weight:900">🔥 সবগুলো প্যাকেজ একসাথে নিলে মাত্র ৫,০০০ টাকা!</div>
+<p style="font-weight:700;margin:8px 0">অডিও গান + ভিডিও গান + মাইকিং + ফেসবুক বিজ্ঞাপন + গ্রাফিক্স + পোস্টার + AI ভিডিও + কলার টিউন + ফেসবুকে ৫,০০০ মানুষের কাছে পৌঁছানো + বাল্ক SMS</p>
+<button class="btn" style="background:#fff;color:#991b1b" onclick="togglePkg()">📦 প্যাকেজে কি কি থাকবে দেখুন</button>
+<button class="btn wa" onclick="pickService('package')">✅ এই প্যাকেজ অর্ডার করুন</button>
+<div id="pkgList" style="display:none;text-align:left;background:rgba(0,0,0,.35);border-radius:14px;padding:16px;margin-top:14px;font-size:17px;line-height:1.9">
+<b>সবগুলো প্যাকেজে যা যা থাকবে:</b><br>
+✅ অডিও গান<br>✅ ভিডিও গান<br>✅ মাইকিং বিজ্ঞাপন<br>✅ ফেসবুক বিজ্ঞাপন<br>✅ গ্রাফিক্স বিজ্ঞাপন<br>✅ পোস্টার ডিজাইন<br>✅ AI ভিডিও বিজ্ঞাপন<br>✅ কলার টিউন<br>✅ ফেসবুকে ৫,০০০ মানুষের কাছে পৌঁছানো<br>✅ বাল্ক SMS<br>
+<b style="font-size:21px">সব মিলিয়ে মাত্র ৫,০০০ টাকা</b>
+</div></div>
+<div style="max-width:760px;margin:14px auto;background:#052e16;border:2px solid #22c55e;border-radius:18px;padding:18px">
+<div style="font-size:clamp(19px,4.5vw,27px);font-weight:900;color:#4ade80">📍 আমরা প্রার্থীর এলাকার সর্বস্তরের জনগণের কাছে তাদের প্রচারণা পৌঁছে দেই</div>
+<p style="margin:8px 0">লোকেশন ভিত্তিক প্রচারণা — কল, মেসেজ ও ফেসবুক ভিডিওর মাধ্যমে আপনার এলাকার মানুষের কাছে সরাসরি পৌঁছানো হয়। <b>খরচ আলোচনা সাপেক্ষে।</b></p>
+<button class="btn wa" onclick="pickService('location')">📍 লোকেশন প্রচারণা অর্ডার করুন</button></div>
+<br>
 <button class="btn wa" onclick="openViewer('all')">▶ ডেমো দেখুন (Shorts স্টাইল)</button>
 <a class="btn call" href="tel:+8801965732537">📞 কল করুন</a>
 <a class="btn ghost" href="https://wa.me/8801965732537?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%86%E0%A6%AE%E0%A6%BF%20%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%20%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" target="_blank" rel="noopener">WhatsApp</a>
 </header>
 <div class="wrap">
-<h2>🎬 ডেমো দেখুন</h2>
+<h2>🎬 ডেমো দেখুন (মোট ৬৩টা)</h2><p style="color:#cbd5e1">ক্যাটাগরিতে ক্লিক করলেই শুধু সেই ডেমোগুলো আসবে, ভিডিও চলবে ডেমোতে ক্লিক করলে — HD কোয়ালিটি।</p>
 <div class="cats" id="cats"></div>
 <div class="grid" id="grid"></div>
-<img class="logostrip logoposter" style="margin-top:26px"  alt="প্রচার প্রচারণা রেকর্ডিং স্টুডিও">
+
 
 <h2>💰 সার্ভিস ও অফার দাম</h2>
 <div class="svc" id="svcs"></div>
@@ -126,7 +141,7 @@ progress{width:100%;height:10px}
 <details><summary><b>কতক্ষণ সময় লাগে?</b></summary><p>কাজ অনুযায়ী সময় জানিয়ে দেওয়া হবে, সাধারণত দ্রুত ডেলিভারি দেওয়া হয়।</p></details>
 <details><summary><b>পেমেন্ট কখন করতে হবে?</b></summary><p>মাত্র ২০% অগ্রিমে কাজ শুরু, বাকি কাজ শেষে। চাইলে ৫০% বা ফুলও পাঠাতে পারবেন।</p></details>
 </div>
-<footer><img class="logostrip logoposter"  alt="প্রচার প্রচারণা রেকর্ডিং স্টুডিও">প্রচার প্রচারণা রেকর্ডিং স্টুডিও<br>WhatsApp / কল: 01965-732537</footer>
+<footer>প্রচার প্রচারণা রেকর্ডিং স্টুডিও<br>WhatsApp / কল: 01965-732537</footer>
 <div class="sticky">
 <a class="call" href="tel:+8801965732537">📞 কল করুন</a>
 <a class="wa" href="https://wa.me/8801965732537" target="_blank" rel="noopener">WhatsApp করুন</a>
@@ -146,26 +161,37 @@ const SERVICES={
  doc:{name:'ডকুমেন্টারি ভিডিও',reg:1500},
  caller:{name:'কলার টিউন',reg:500},
  poster:{name:'পোস্টার ডিজাইন',reg:0},
- location:{name:'লোকেশন ভিত্তিক প্রচারণা',reg:0}
+ location:{name:'লোকেশন ভিত্তিক প্রচারণা (এলাকার সর্বস্তরের জনগণের কাছে পৌঁছানো)',reg:0},
+ package:{name:'🔥 সবগুলো প্যাকেজ একসাথে',reg:5000,flat:true}
 };
-const CATS=[['all','সব ডেমো'],['asong','🎵 অডিও গান'],['vsong','🎬 ভিডিও গান'],['ai','🤖 AI ভিডিও বিজ্ঞাপন'],['motion','✨ মোশন গ্রাফিক্স'],['doc','🎥 ডকুমেন্টারি ভিডিও'],['photo','🖼️ ছবি দিয়ে বিজ্ঞাপন'],['miking','🎤 মাইকিং'],['poster','🎨 পোস্টার ডিজাইন']];
+const CATS=[['asong','🎵','অডিও গান'],['vsong','🎬','ভিডিও গান'],['ai','✨▶️','AI ভিডিও বিজ্ঞাপন'],['motion','🔷▶️','মোশন গ্রাফিক্স'],['doc','🎥','ডকুমেন্টারি ভিডিও'],['photo','🖼️','ছবি দিয়ে বিজ্ঞাপন'],['miking','📣','মাইকিং বিজ্ঞাপন'],['duet','🎤🎤','ডুয়েট বিজ্ঞাপন'],['poster','🎨','পোস্টার ডিজাইন'],['caller','📞🎵','কলার টিউন'],['location','📍','লোকেশন ভিত্তিক প্রচারণা'],['package','🔥','সব প্যাকেজ ৫,০০০ টাকা'],['all','▶️','সব ডেমো (৬৩টা)']];
 const ASONG_NOTICE='আপনি চাইলে যে কোনো অডিও গানের সাথে আপনার তথ্য দিয়ে ভিডিও তৈরি করে নিতে পারবেন।';
 const LOGO_POSTER='data:image/jpeg;base64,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';
 const DEMOS=[{"id": "miking1", "cat": "miking", "title": "মাইকিং ডেমো ১", "svc": "miking", "type": "audio", "thumb": ""}, {"id": "miking2", "cat": "miking", "title": "মাইকিং ডেমো ২", "svc": "miking", "type": "audio", "thumb": ""}, {"id": "miking3", "cat": "miking", "title": "মাইকিং ডেমো ৩", "svc": "miking", "type": "audio", "thumb": ""}, {"id": "miking4", "cat": "miking", "title": "মাইকিং ডেমো ৪", "svc": "miking", "type": "audio", "thumb": ""}, {"id": "miking5", "cat": "miking", "title": "মাইকিং ডেমো ৫", "svc": "miking", "type": "audio", "thumb": ""}, {"id": "motion1", "cat": "motion", "title": "মোশন গ্রাফিক্স ডেমো ১", "svc": "motion", "type": "video", "thumb": ""}, {"id": "motion2", "cat": "motion", "title": "মোশন গ্রাফিক্স ডেমো ২", "svc": "motion", "type": "video", "thumb": ""}, {"id": "motion3", "cat": "motion", "title": "মোশন গ্রাফিক্স ডেমো ৩", "svc": "motion", "type": "video", "thumb": ""}, {"id": "motion4", "cat": "motion", "title": "মোশন গ্রাফিক্স ডেমো ৪", "svc": "motion", "type": "video", "thumb": ""}, {"id": "motion5", "cat": "motion", "title": "মোশন গ্রাফিক্স ডেমো ৫", "svc": "motion", "type": "video", "thumb": ""}, {"id": "motion6", "cat": "motion", "title": "মোশন গ্রাফিক্স ডেমো ৬", "svc": "motion", "type": "video", "thumb": ""}, {"id": "motion7", "cat": "motion", "title": "ডকুমেন্টারি স্টাইল প্রচারণা", "svc": "motion", "type": "video", "thumb": ""}, {"id": "vsong1", "cat": "vsong", "title": "ভিডিও গান ডেমো ১", "svc": "vsong", "type": "video", "thumb": ""}, {"id": "vsong2", "cat": "vsong", "title": "ভিডিও গান ডেমো ২", "svc": "vsong", "type": "video", "thumb": ""}, {"id": "vsong3", "cat": "vsong", "title": "ভিডিও গান ডেমো ৩", "svc": "vsong", "type": "video", "thumb": ""}, {"id": "vsong4", "cat": "vsong", "title": "ভিডিও গান ডেমো ৪", "svc": "vsong", "type": "video", "thumb": ""}, {"id": "vsong5", "cat": "vsong", "title": "ভিডিও গান ডেমো ৫", "svc": "vsong", "type": "video", "thumb": ""}, {"id": "photo1", "cat": "photo", "title": "ছবি দিয়ে বিজ্ঞাপন ডেমো ১", "svc": "photo", "type": "video", "thumb": ""}, {"id": "photo2", "cat": "photo", "title": "ছবি দিয়ে বিজ্ঞাপন ডেমো ২", "svc": "photo", "type": "video", "thumb": ""}, {"id": "photo3", "cat": "photo", "title": "ছবি দিয়ে বিজ্ঞাপন ডেমো ৩", "svc": "photo", "type": "video", "thumb": ""}, {"id": "poster1", "cat": "poster", "title": "পোস্টার ডিজাইন ডেমো 1", "svc": "poster", "type": "image", "thumb": ""}, {"id": "poster2", "cat": "poster", "title": "পোস্টার ডিজাইন ডেমো 2", "svc": "poster", "type": "image", "thumb": ""}, {"id": "poster3", "cat": "poster", "title": "পোস্টার ডিজাইন ডেমো 3", "svc": "poster", "type": "image", "thumb": ""}, {"id": "poster4", "cat": "poster", "title": "পোস্টার ডিজাইন ডেমো 4", "svc": "poster", "type": "image", "thumb": ""}, {"id": "poster5", "cat": "poster", "title": "পোস্টার ডিজাইন ডেমো 5", "svc": "poster", "type": "image", "thumb": ""}, {"id": "poster6", "cat": "poster", "title": "পোস্টার ডিজাইন ডেমো 6", "svc": "poster", "type": "image", "thumb": ""}, {"id": "poster7", "cat": "poster", "title": "পোস্টার ডিজাইন ডেমো 7", "svc": "poster", "type": "image", "thumb": ""}, {"id": "poster8", "cat": "poster", "title": "পোস্টার ডিজাইন ডেমো 8", "svc": "poster", "type": "image", "thumb": ""}, {"id": "asong1", "cat": "asong", "title": "অডিও গান ডেমো ১", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong2", "cat": "asong", "title": "অডিও গান ডেমো ২", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong3", "cat": "asong", "title": "অডিও গান ডেমো ৩", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong4", "cat": "asong", "title": "অডিও গান ডেমো ৪", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong5", "cat": "asong", "title": "অডিও গান ডেমো ৫", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong6", "cat": "asong", "title": "অডিও গান ডেমো ৬", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong7", "cat": "asong", "title": "অডিও গান ডেমো ৭", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong8", "cat": "asong", "title": "অডিও গান ডেমো ৮", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong9", "cat": "asong", "title": "অডিও গান ডেমো ৯", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong10", "cat": "asong", "title": "অডিও গান ডেমো ১০", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong11", "cat": "asong", "title": "অডিও গান ডেমো ১১", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong12", "cat": "asong", "title": "অডিও গান ডেমো ১২", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong13", "cat": "asong", "title": "অডিও গান ডেমো ১৩", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong14", "cat": "asong", "title": "অডিও গান ডেমো ১৪", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong15", "cat": "asong", "title": "অডিও গান ডেমো ১৫", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong16", "cat": "asong", "title": "অডিও গান ডেমো ১৬", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong17", "cat": "asong", "title": "অডিও গান ডেমো ১৭", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong18", "cat": "asong", "title": "অডিও গান ডেমো ১৮", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong19", "cat": "asong", "title": "অডিও গান ডেমো ১৯", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong20", "cat": "asong", "title": "অডিও গান ডেমো ২০", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong21", "cat": "asong", "title": "অডিও গান ডেমো ২১", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong22", "cat": "asong", "title": "অডিও গান ডেমো ২২", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "asong23", "cat": "asong", "title": "অডিও গান ডেমো ২৩", "svc": "asong", "type": "audio", "thumb": ""}, {"id": "ai1", "cat": "ai", "title": "AI ভিডিও ডেমো ১", "svc": "ai", "type": "video", "thumb": ""}, {"id": "ai2", "cat": "ai", "title": "AI ভিডিও ডেমো ২", "svc": "ai", "type": "video", "thumb": ""}, {"id": "ai3", "cat": "ai", "title": "AI ভিডিও ডেমো ৩", "svc": "ai", "type": "video", "thumb": ""}, {"id": "ai4", "cat": "ai", "title": "AI ভিডিও ডেমো ৪", "svc": "ai", "type": "video", "thumb": ""}, {"id": "ai5", "cat": "ai", "title": "AI ভিডিও ডেমো ৫", "svc": "ai", "type": "video", "thumb": ""}, {"id": "ai6", "cat": "ai", "title": "AI ভিডিও ডেমো ৬", "svc": "ai", "type": "video", "thumb": ""}, {"id": "ai7", "cat": "ai", "title": "AI ভিডিও ডেমো ৭", "svc": "ai", "type": "video", "thumb": ""}, {"id": "ai8", "cat": "ai", "title": "AI ভিডিও ডেমো ৮", "svc": "ai", "type": "video", "thumb": ""}, {"id": "ai9", "cat": "ai", "title": "AI ভিডিও ডেমো ৯", "svc": "ai", "type": "video", "thumb": ""}, {"id": "doc1", "cat": "doc", "title": "ডকুমেন্টারি ডেমো ১", "svc": "doc", "type": "video", "thumb": ""}, {"id": "doc2", "cat": "doc", "title": "ডকুমেন্টারি ডেমো ২", "svc": "doc", "type": "video", "thumb": ""}, {"id": "doc3", "cat": "doc", "title": "ডকুমেন্টারি ডেমো ৩", "svc": "doc", "type": "video", "thumb": ""}];
 const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
-const offer=s=>SERVICES[s].reg?Math.round(SERVICES[s].reg*.7):0;
-let curCat='all',pct=20,selectedDemo=null;
+const offer=s=>SERVICES[s].flat?SERVICES[s].reg:(SERVICES[s].reg?Math.round(SERVICES[s].reg*.7):0);
+let curCat='',pct=20,selectedDemo=null;
 const mediaCache={},mediaWait={};let THUMBS={};window.__thumbs=t=>{THUMBS=t;renderGrid();};
 window.__demo=(id,data)=>{mediaCache[id]=data;(mediaWait[id]||[]).forEach(f=>f(data));delete mediaWait[id];};
-function loadMedia(id){return new Promise(res=>{if(mediaCache[id])return res(mediaCache[id]);(mediaWait[id]=mediaWait[id]||[]).push(res);const s=document.createElement('script');s.src='demos/'+id+'.js';s.onerror=()=>res('');document.head.appendChild(s);});}
-function priceHtml(svc){const s=SERVICES[svc];return s.reg?`<span class="price"><s>৳${bn(s.reg)}</s> ৳${bn(offer(svc))}</span>`:'<span class="price">আলোচনা সাপেক্ষে</span>';}
-function renderCats(){document.getElementById('cats').innerHTML=CATS.map(([k,v])=>`<button class="cat ${k===curCat?'on':''}" onclick="setCat('${k}')">${v}</button>`).join('');}
-function setCat(k){curCat=k;renderCats();renderGrid();}
+const PARTS={motion7:3};window.__parts={};
+window.__part=(id,n,data)=>{window.__parts[id]=window.__parts[id]||{};window.__parts[id][n]=data;
+ if(Object.keys(window.__parts[id]).length===PARTS[id]){let full='';for(let i=1;i<=PARTS[id];i++)full+=window.__parts[id][i];window.__demo(id,full);}};
+function loadMedia(id){return new Promise(res=>{if(mediaCache[id])return res(mediaCache[id]);(mediaWait[id]=mediaWait[id]||[]).push(res);
+ const files=PARTS[id]?Array.from({length:PARTS[id]},(_,i)=>'demos/'+id+'-p'+(i+1)+'.js'):['demos/'+id+'.js'];
+ (async()=>{for(const f of files){await new Promise(r=>{const s=document.createElement('script');s.src=f;s.onload=r;s.onerror=r;document.head.appendChild(s);});}})();});}
+function priceHtml(svc){const s=SERVICES[svc];return s.flat?`<span class="price">মাত্র ৳${bn(s.reg)}</span>`:(s.reg?`<span class="price"><s>৳${bn(s.reg)}</s> ৳${bn(offer(svc))}</span>`:'<span class="price">আলোচনা সাপেক্ষে</span>');}
+function renderCats(){document.getElementById('cats').innerHTML=CATS.map(([k,ic,v])=>`<button class="cat ${k===curCat?'on':''}" onclick="setCat('${k}')"><span style="display:block;font-size:38px;line-height:1.1">${ic}</span>${v}</button>`).join('');}
+const thumbsLoaded={};
+function setCat(k){if(k==='package'){document.getElementById('pkgList').style.display='block';window.scrollTo({top:0,behavior:'smooth'});return;}curCat=k;renderCats();renderGrid();
+ if(k&&k!=='all'&&k!=='asong'&&k!=='miking'&&!thumbsLoaded[k]){thumbsLoaded[k]=1;const t=document.createElement('script');t.src='demos/thumbs-'+k+'.js';document.head.appendChild(t);}
+ if(k==='all'){['motion','vsong','photo','ai','doc','poster'].forEach(c=>{if(!thumbsLoaded[c]){thumbsLoaded[c]=1;const t=document.createElement('script');t.src='demos/thumbs-'+c+'.js';document.head.appendChild(t);}});}}
 function renderGrid(){
+ if(!curCat){document.getElementById('grid').innerHTML='<div class="sum" style="grid-column:1/-1;text-align:center;font-size:18px">👆 উপরে একটি ক্যাটাগরিতে ক্লিক করুন — শুধু সেই ডেমোগুলোই লোড হবে, পেজ দ্রুত খুলবে।</div>';return;}
  const list=DEMOS.filter(d=>curCat==='all'||d.cat===curCat);
+ if(!list.length){document.getElementById('grid').innerHTML=`<div class="sum" style="grid-column:1/-1;text-align:center;font-size:18px">এই সার্ভিসের ডেমো শীঘ্রই আসছে।<br><button class="btn wa" onclick="pickService('${curCat}')">✅ অর্ডার করুন</button></div>`;return;}
  document.getElementById('grid').innerHTML=(curCat==='asong'?`<div class="sum" style="grid-column:1/-1">📢 ${ASONG_NOTICE}</div>`:'')+list.map(d=>`
  <div class="card ${selectedDemo&&selectedDemo.id===d.id?'sel':''}" onclick="openViewer('${d.cat}','${d.id}')">
- ${THUMBS[d.id]?`<img loading="lazy" decoding="async" src="${THUMBS[d.id]}" alt="">`:`<img class="logoimg" loading="lazy" decoding="async" src="${LOGO_POSTER}" alt="প্রচার প্রচারণা রেকর্ডিং স্টুডিও">`}
+ ${THUMBS[d.id]?`<img loading="lazy" decoding="async" src="${THUMBS[d.id]}" alt="">`:`<div class="noimg">${d.type==='audio'?'🎵':d.type==='image'?'🎨':'▶️'}</div>`}
  <div><b>${d.title}</b>${priceHtml(d.svc)}<br><small>▶ ক্লিক করে দেখুন</small></div></div>`).join('');
 }
 function renderSvcs(){document.getElementById('svcs').innerHTML=Object.entries(SERVICES).map(([k,s])=>`
@@ -174,6 +200,7 @@ function renderSvcs(){document.getElementById('svcs').innerHTML=Object.entries(S
  const sel=document.getElementById('service');
  sel.innerHTML=Object.entries(SERVICES).map(([k,s])=>`<option value="${k}">${s.name}${s.reg?' — অফারে ৳'+bn(offer(k)):' — আলোচনা সাপেক্ষে'}</option>`).join('');
 }
+function togglePkg(){const e=document.getElementById('pkgList');e.style.display=e.style.display==='none'?'block':'none';}
 function pickService(k){document.getElementById('service').value=k;calc();document.getElementById('order').scrollIntoView({behavior:'smooth'});}
 function selectDemo(d){selectedDemo=d;document.getElementById('service').value=d.svc;
  document.getElementById('selDemo').innerHTML=`✅ আপনার পছন্দের ডেমো: <b>${d.title}</b> — ${SERVICES[d.svc].name}`;calc();renderGrid();}
@@ -181,7 +208,7 @@ function setPct(p,el){pct=p;document.querySelectorAll('.pct').forEach(b=>b.class
 function calc(){const k=document.getElementById('service').value,s=SERVICES[k],box=document.getElementById('calcBox');
  if(!s.reg){box.innerHTML='এই সার্ভিসের দাম আলোচনা সাপেক্ষে — WhatsApp-এ কথা বলুন।';return;}
  const off=offer(k),now=Math.round(off*pct/100);
- box.innerHTML=`রেগুলার দাম <s>৳${bn(s.reg)}</s> → অফার দাম <b>৳${bn(off)}</b><br>এখন পাঠাবেন (${bn(pct)}%): <b>৳${bn(now)}</b> &nbsp;|&nbsp; বাকি থাকবে: <b>৳${bn(off-now)}</b>`;}
+ box.innerHTML=(s.flat?`প্যাকেজের দাম <b>মাত্র ৳${bn(off)}</b><br>`:`রেগুলার দাম <s>৳${bn(s.reg)}</s> → অফার দাম <b>৳${bn(off)}</b><br>`)+`এখন পাঠাবেন (${bn(pct)}%): <b>৳${bn(now)}</b> &nbsp;|&nbsp; বাকি থাকবে: <b>৳${bn(off-now)}</b>`;}
 function copyNum(btn){navigator.clipboard&&navigator.clipboard.writeText('01965732537');btn.textContent='✅ কপি হয়েছে';setTimeout(()=>btn.textContent='নম্বর কপি করুন',2000);}
 function submitOrder(e){e.preventDefault();
  const k=document.getElementById('service').value,s=SERVICES[k],off=offer(k),now=s.reg?Math.round(off*pct/100):0;
@@ -217,7 +244,6 @@ async function activate(sec){
  if(img&&img.dataset.full!=='1'){img.src=await loadMedia(d.id);img.dataset.full='1';}
  if(a){await toggleAudio(d.id,sec.querySelector('.pbtn'),true);}
  }finally{if(sp)sp.classList.remove('on');}
- const nx=sec.nextElementSibling;if(nx&&nx.dataset.demo)setTimeout(()=>loadMedia(nx.dataset.demo),800);
 }
 function selectDemoSilent(d){selectedDemo=d;document.getElementById('service').value=d.svc;
  document.getElementById('selDemo').innerHTML=`✅ আপনার পছন্দের ডেমো: <b>${d.title}</b> — ${SERVICES[d.svc].name}`;calc();}
@@ -238,24 +264,26 @@ async function toggleAudio(id,btn,forcePlay){
   document.getElementById('live-'+id).textContent='● অডিও চলছে';}
  else{a.pause();if(lv)lv.pause();cas.classList.remove('playing');btn.textContent='▶';document.getElementById('live-'+id).textContent='';}
 }
+let viewList=[],viewIdx=0;
 function openViewer(cat,startId){
- const list=DEMOS.filter(d=>cat==='all'||d.cat===cat);
- document.getElementById('vtitle').textContent=(CATS.find(c=>c[0]===cat)||[])[1]||'ডেমো';
- const feed=document.getElementById('feed');feed.innerHTML=list.map(shortHtml).join('');
+ viewList=DEMOS.filter(d=>cat==='all'||d.cat===cat);
+ viewIdx=startId?Math.max(0,viewList.findIndex(d=>d.id===startId)):0;
+ document.getElementById('vtitle').textContent=(CATS.find(c=>c[0]===cat)||[])[2]||'ডেমো';
  document.getElementById('viewer').classList.add('open');document.body.style.overflow='hidden';
- if(observer)observer.disconnect();
- observer=new IntersectionObserver(es=>{es.forEach(e=>{if(e.intersectionRatio>.6)activate(e.target);else deactivate(e.target);});},{root:feed,threshold:[.6]});
- feed.querySelectorAll('.short').forEach(s=>observer.observe(s));
- if(startId){const el=feed.querySelector(`.short[data-demo="${startId}"]`);if(el)setTimeout(()=>el.scrollIntoView(),50);}
+ showCurrent();
 }
+function showCurrent(){
+ const feed=document.getElementById('feed'),d=viewList[viewIdx];
+ feed.innerHTML=shortHtml(d)+`<div style="position:absolute;bottom:96px;left:0;right:0;display:flex;justify-content:space-between;padding:0 14px;z-index:6">
+ <button class="btn ghost" onclick="stepDemo(-1)">◀ আগের</button><button class="btn ghost" onclick="stepDemo(1)">পরের ▶</button></div>`;
+ feed.style.position='relative';
+ activate(feed.querySelector('.short'));
+}
+function stepDemo(n){document.querySelectorAll('#feed video,#feed audio').forEach(m=>m.pause());
+ viewIdx=(viewIdx+n+viewList.length)%viewList.length;showCurrent();}
 function closeViewer(){document.querySelectorAll('#feed video,#feed audio').forEach(m=>m.pause());
  document.getElementById('viewer').classList.remove('open');document.body.style.overflow='';renderGrid();
- const h=document.getElementById('heroLogo');if(h&&h.src)h.play().catch(()=>{});}
+}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeViewer();});
 renderCats();renderGrid();renderSvcs();calc();
-document.querySelectorAll('.logoposter').forEach(i=>i.src=LOGO_POSTER);
-const hero=document.getElementById('heroLogo');if(hero)hero.poster=LOGO_POSTER;
-const idle=window.requestIdleCallback||(f=>setTimeout(f,300));
-idle(()=>{const t=document.createElement('script');t.src='demos/thumbs.js';document.head.appendChild(t);});
-idle(()=>loadMedia('logo').then(d=>{if(hero&&d){hero.src=d;hero.muted=true;hero.play().catch(()=>{});}}));
 </script></body></html>
