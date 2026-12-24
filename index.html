@@ -173,7 +173,7 @@ const offer=s=>SERVICES[s].flat?SERVICES[s].reg:(SERVICES[s].reg?Math.round(SERV
 let curCat='',pct=20,selectedDemo=null;
 const mediaCache={},mediaWait={};let THUMBS={};window.__thumbs=t=>{THUMBS=t;renderGrid();};
 window.__demo=(id,data)=>{mediaCache[id]=data;(mediaWait[id]||[]).forEach(f=>f(data));delete mediaWait[id];};
-const PARTS={motion7:3};window.__parts={};
+const PARTS={"motion1": 4, "motion2": 6, "motion3": 4, "motion4": 5, "motion5": 4, "motion6": 3, "motion7": 19, "vsong1": 4, "vsong2": 4, "vsong3": 4, "vsong4": 4, "vsong5": 3, "photo1": 5, "photo2": 5, "photo3": 4, "ai1": 5, "ai2": 4, "ai3": 5, "ai4": 4, "ai5": 4, "ai6": 5, "ai7": 3, "ai8": 5, "ai9": 5, "doc1": 4, "doc2": 2, "doc3": 5};window.__parts={};
 window.__part=(id,n,data)=>{window.__parts[id]=window.__parts[id]||{};window.__parts[id][n]=data;
  if(Object.keys(window.__parts[id]).length===PARTS[id]){let full='';for(let i=1;i<=PARTS[id];i++)full+=window.__parts[id][i];window.__demo(id,full);}};
 function loadMedia(id){return new Promise(res=>{if(mediaCache[id])return res(mediaCache[id]);(mediaWait[id]=mediaWait[id]||[]).push(res);
@@ -229,10 +229,22 @@ function shortHtml(d){
  <div class="info"><b>${d.title}</b><br>${SERVICES[d.svc].name}<br>${priceHtml(d.svc)} <small>(ডেমো প্রিভিউ)</small></div>
  <div class="side">
  <button class="wa" onclick="orderDemo('${d.id}')">অর্ডার করুন</button>
+ <button id="like-${d.id}" style="background:#fff;color:#dc2626" onclick="toggleLike('${d.id}',this)"></button>
+ <button style="background:#1e293b;color:#fff" onclick="shareDemo('${d.id}')">↗ শেয়ার</button>
  <a class="wa" style="background:#22c55e;color:#052e16" target="_blank" rel="noopener" href="https://wa.me/8801965732537?text=${encodeURIComponent('আসসালামু আলাইকুম, '+d.title+' ডেমোটা পছন্দ হয়েছে, অর্ডার করতে চাই।')}">WhatsApp</a>
  <a class="call" href="tel:+8801965732537">কল করুন</a>
  </div></section>`;
 }
+function likedSet(){try{return JSON.parse(localStorage.getItem('likedDemos')||'[]')}catch(e){return[]}}
+function likeLabel(id){return likedSet().includes(id)?'❤️ ১':'🤍 লাইক';}
+function toggleLike(id,btn){let a=likedSet();a=a.includes(id)?a.filter(x=>x!==id):a.concat(id);
+ localStorage.setItem('likedDemos',JSON.stringify(a));btn.textContent=likeLabel(id);}
+async function shareDemo(id){const d=DEMOS.find(x=>x.id===id);
+ const url=location.origin+location.pathname+'#demo='+id;
+ const text=d.title+' — প্রচার প্রচারণা রেকর্ডিং স্টুডিও ডেমো';
+ if(navigator.share){try{await navigator.share({title:text,text,url});return;}catch(e){}}
+ if(navigator.clipboard){await navigator.clipboard.writeText(url);alert('লিংক কপি হয়েছে ✅');}
+ else window.open('https://wa.me/?text='+encodeURIComponent(text+' '+url),'_blank');}
 function orderDemo(id){const d=DEMOS.find(x=>x.id===id);selectDemo(d);closeViewer();document.getElementById('order').scrollIntoView({behavior:'smooth'});}
 async function activate(sec){
  const d=DEMOS.find(x=>x.id===sec.dataset.demo);selectDemoSilent(d);
@@ -277,6 +289,7 @@ function showCurrent(){
  feed.innerHTML=shortHtml(d)+`<div style="position:absolute;bottom:96px;left:0;right:0;display:flex;justify-content:space-between;padding:0 14px;z-index:6">
  <button class="btn ghost" onclick="stepDemo(-1)">◀ আগের</button><button class="btn ghost" onclick="stepDemo(1)">পরের ▶</button></div>`;
  feed.style.position='relative';
+ const lb=document.getElementById('like-'+d.id);if(lb)lb.textContent=likeLabel(d.id);
  activate(feed.querySelector('.short'));
 }
 function stepDemo(n){document.querySelectorAll('#feed video,#feed audio').forEach(m=>m.pause());
@@ -286,4 +299,5 @@ function closeViewer(){document.querySelectorAll('#feed video,#feed audio').forE
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeViewer();});
 renderCats();renderGrid();renderSvcs();calc();
+if(location.hash.startsWith('#demo=')){const id=location.hash.slice(6),d=DEMOS.find(x=>x.id===id);if(d)openViewer(d.cat,id);}
 </script></body></html>
