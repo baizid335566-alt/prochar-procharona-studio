@@ -299,7 +299,6 @@ function shortHtml(d){
  <div class="side">
  <button class="samplelabel" type="button">Demo</button>
  <button id="like-${d.id}" style="background:#fff;color:#dc2626" onclick="toggleLike('${d.id}',this)"></button>
- <button style="background:#334155;color:#fff">💬 ${bn((SAMPLE_STATS[d.id]||[0,0,0])[1])}</button>
  <button style="background:#1e293b;color:#fff" onclick="shareDemo('${d.id}')">↗ ${bn((SAMPLE_STATS[d.id]||[0,0,0])[2])}</button>
  </div></section>`;
 }
