@@ -234,14 +234,14 @@ const SAMPLE_STATS={"miking1": [1432, 840, 1219], "miking2": [1291, 916, 1230], 
 const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]);
 const offer=s=>SERVICES[s].flat?SERVICES[s].reg:(SERVICES[s].reg?Math.round(SERVICES[s].reg*.7):0);
 let curCat='',pct=20,selectedDemo=null;
-const mediaCache={},mediaWait={};let THUMBS={};window.__thumbs=t=>{THUMBS=t;renderGrid();};
-window.__demo=(id,data)=>{mediaCache[id]=data;(mediaWait[id]||[]).forEach(f=>f(data));delete mediaWait[id];};
+const mediaCache={},mediaWait={};let currentLoad=null;const loadScripts={};function cancelOtherLoads(keep){Object.keys(loadScripts).forEach(id=>{if(id!==keep){loadScripts[id].forEach(x=>{x.removeAttribute('src');x.remove();});delete loadScripts[id];delete mediaWait[id];if(window.__parts)delete window.__parts[id];}});}let THUMBS={};window.__thumbs=t=>{THUMBS=t;renderGrid();};
+window.__demo=(id,data)=>{if(id!==currentLoad&&id!=='logo')return;mediaCache[id]=data;delete loadScripts[id];(mediaWait[id]||[]).forEach(f=>f(data));delete mediaWait[id];};
 const PARTS={"motion1": 4, "motion2": 6, "motion3": 4, "motion4": 5, "motion5": 4, "motion6": 3, "motion7": 19, "vsong1": 4, "vsong2": 4, "vsong3": 4, "vsong4": 4, "vsong5": 3, "photo1": 5, "photo2": 5, "photo3": 4, "ai1": 5, "ai2": 4, "ai3": 5, "ai4": 4, "ai5": 4, "ai6": 5, "ai7": 3, "ai8": 5, "ai9": 5, "doc1": 4, "doc2": 2, "doc3": 5};window.__parts={};
-window.__part=(id,n,data)=>{window.__parts[id]=window.__parts[id]||{};window.__parts[id][n]=data;
+window.__part=(id,n,data)=>{if(id!==currentLoad)return;window.__parts[id]=window.__parts[id]||{};window.__parts[id][n]=data;
  if(Object.keys(window.__parts[id]).length===PARTS[id]){let full='';for(let i=1;i<=PARTS[id];i++)full+=window.__parts[id][i];window.__demo(id,full);}};
-function loadMedia(id){return new Promise(res=>{if(mediaCache[id])return res(mediaCache[id]);(mediaWait[id]=mediaWait[id]||[]).push(res);
- const files=PARTS[id]?Array.from({length:PARTS[id]},(_,i)=>'demos/'+id+'-p'+(i+1)+'.js'):['demos/'+id+'.js'];
- files.forEach(f=>{const s=document.createElement('script');s.src=f;document.head.appendChild(s);});});}
+function loadMedia(id){currentLoad=id;cancelOtherLoads(id);return new Promise(res=>{if(mediaCache[id])return res(mediaCache[id]);(mediaWait[id]=mediaWait[id]||[]).push(res);if(loadScripts[id])return;
+ const files=PARTS[id]?Array.from({length:PARTS[id]},(_,i)=>'demos/'+id+'-p'+(i+1)+'.js'):['demos/'+id+'.js'];loadScripts[id]=[];
+ files.forEach(f=>{const s=document.createElement('script');s.src=f;loadScripts[id].push(s);document.head.appendChild(s);});});}
 function priceHtml(svc){const s=SERVICES[svc];return s.flat?`<span class="price">মাত্র ৳${bn(s.reg)}</span>`:(s.reg?`<span class="price"><s>৳${bn(s.reg)}</s> ৳${bn(offer(svc))}</span>`:'<span class="price">আলোচনা সাপেক্ষে</span>');}
 function renderCats(){document.getElementById('cats').innerHTML=CATS.map(([k,ic,v])=>`<button class="cat ${k===curCat?'on':''}" onclick="setCat('${k}')"><span style="display:block;font-size:38px;line-height:1.1">${ic}</span>${v}</button>`).join('');}
 const thumbsLoaded={};
@@ -360,7 +360,7 @@ function showCurrent(){
  feed.querySelectorAll('.short').forEach(sec=>observer.observe(sec));
  const target=feed.children[viewIdx];if(target)target.scrollIntoView({behavior:'instant',block:'start'});
 }
-function closeViewer(){if(observer)observer.disconnect();document.querySelectorAll('#feed video,#feed audio').forEach(m=>m.pause());
+function closeViewer(){currentLoad=null;cancelOtherLoads(null);if(observer)observer.disconnect();document.querySelectorAll('#feed video,#feed audio').forEach(m=>m.pause());
  document.getElementById('viewer').classList.remove('open');document.body.style.overflow='';renderGrid();
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeViewer();});
