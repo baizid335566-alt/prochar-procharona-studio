@@ -192,7 +192,7 @@ textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #475569;bac
 <h2 style="color:#fbbf24">🔥 সকল সার্ভিস এক প্যাকেজে মাত্র ৫,০০০ টাকা</h2>
 <div class="box" style="background:#0e1c42;border:2px solid #f59e0b">
 <b>সবগুলো প্যাকেজে যা যা থাকবে:</b><br>
-✅ অডিও গান<br>✅ ভিডিও গান<br>✅ মাইকিং বিজ্ঞাপন<br>✅ ফেসবুক বিজ্ঞাপন<br>✅ গ্রাফিক্স বিজ্ঞাপন<br>✅ পোস্টার ডিজাইন<br>✅ AI ভিডিও বিজ্ঞাপন<br>✅ কলার টিউন<br>✅ ফেসবুকে ৫,০০০ মানুষের কাছে পৌঁছানো<br>✅ বাল্ক SMS<br>
+✅ অডিও গান<br>✅ ভিডিও গান<br>✅ মাইকিং বিজ্ঞাপন<br>✅ ফেসবুক বিজ্ঞাপন<br>✅ গ্রাফিক্স বিজ্ঞাপন<br>✅ পোস্টার ডিজাইন<br>✅ AI ভিডিও বিজ্ঞাপন<br>✅ ডকুমেন্টারি ভিডিও<br>✅ কলার টিউন<br>✅ ফেসবুকে ৫,০০০ মানুষের কাছে পৌঁছানো<br>✅ বাল্ক SMS<br>
 <b>সব মিলিয়ে মাত্র ৫,০০০ টাকা</b>
 </div>
 <button class="bigbtn wa" onclick="closeOverlay('pkgOverlay');pickService('package')">✅ এই প্যাকেজ অর্ডার করুন — ৫,০০০ টাকা</button></div>
@@ -241,7 +241,7 @@ window.__part=(id,n,data)=>{window.__parts[id]=window.__parts[id]||{};window.__p
  if(Object.keys(window.__parts[id]).length===PARTS[id]){let full='';for(let i=1;i<=PARTS[id];i++)full+=window.__parts[id][i];window.__demo(id,full);}};
 function loadMedia(id){return new Promise(res=>{if(mediaCache[id])return res(mediaCache[id]);(mediaWait[id]=mediaWait[id]||[]).push(res);
  const files=PARTS[id]?Array.from({length:PARTS[id]},(_,i)=>'demos/'+id+'-p'+(i+1)+'.js'):['demos/'+id+'.js'];
- (async()=>{for(const f of files){await new Promise(r=>{const s=document.createElement('script');s.src=f;s.onload=r;s.onerror=r;document.head.appendChild(s);});}})();});}
+ files.forEach(f=>{const s=document.createElement('script');s.src=f;document.head.appendChild(s);});});}
 function priceHtml(svc){const s=SERVICES[svc];return s.flat?`<span class="price">মাত্র ৳${bn(s.reg)}</span>`:(s.reg?`<span class="price"><s>৳${bn(s.reg)}</s> ৳${bn(offer(svc))}</span>`:'<span class="price">আলোচনা সাপেক্ষে</span>');}
 function renderCats(){document.getElementById('cats').innerHTML=CATS.map(([k,ic,v])=>`<button class="cat ${k===curCat?'on':''}" onclick="setCat('${k}')"><span style="display:block;font-size:38px;line-height:1.1">${ic}</span>${v}</button>`).join('');}
 const thumbsLoaded={};
